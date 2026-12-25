@@ -1,0 +1,3243 @@
+[
+ {
+  "release": "1.2.0",
+  "score": 0.998,
+  "lid": "s00101",
+  "old": "docs/Formula-Cookbook.md # Basic Instructions > A Quick Word on Naming",
+  "new": "docs/Formula-Cookbook.md # Formula Cookbook > Basic instructions > A quick word on naming"
+ },
+ {
+  "release": "1.2.0",
+  "score": 0.998,
+  "lid": "s00093",
+  "old": "docs/Formula-Cookbook.md # Basic Instructions > Specifying conflicts with other formulae",
+  "new": "docs/Formula-Cookbook.md # Formula Cookbook > Basic instructions > Specifying conflicts with other formulae"
+ },
+ {
+  "release": "1.2.0",
+  "score": 0.997,
+  "lid": "s00091",
+  "old": "docs/Formula-Cookbook.md # Basic Instructions > Check for dependencies",
+  "new": "docs/Formula-Cookbook.md # Formula Cookbook > Basic instructions > Check for dependencies"
+ },
+ {
+  "release": "1.2.0",
+  "score": 0.997,
+  "lid": "s00096",
+  "old": "docs/Formula-Cookbook.md # Basic Instructions > Double-check for dependencies",
+  "new": "docs/Formula-Cookbook.md # Formula Cookbook > Basic instructions > Double-check for dependencies"
+ },
+ {
+  "release": "1.2.0",
+  "score": 0.997,
+  "lid": "s00108",
+  "old": "docs/Formula-Cookbook.md # Convenience Tools > Patches",
+  "new": "docs/Formula-Cookbook.md # Formula Cookbook > Patches"
+ },
+ {
+  "release": "1.2.0",
+  "score": 0.996,
+  "lid": "s00199",
+  "old": "docs/Node-for-Formula-Authors.md # Installation",
+  "new": "docs/Node-for-Formula-Authors.md # Node for Formula Authors > Installation"
+ },
+ {
+  "release": "1.2.0",
+  "score": 0.996,
+  "lid": "s00097",
+  "old": "docs/Formula-Cookbook.md # Basic Instructions > Specifying gems, Python modules, Go projects, etc. as dependencies",
+  "new": "docs/Formula-Cookbook.md # Formula Cookbook > Basic instructions > Specifying gems, Python modules, Go projects, etc. as dependencies"
+ },
+ {
+  "release": "1.2.0",
+  "score": 0.996,
+  "lid": "s00094",
+  "old": "docs/Formula-Cookbook.md # Basic Instructions > Formulae Revisions",
+  "new": "docs/Formula-Cookbook.md # Formula Cookbook > Basic instructions > Formulae revisions"
+ },
+ {
+  "release": "1.2.0",
+  "score": 0.996,
+  "lid": "s00103",
+  "old": "docs/Formula-Cookbook.md # Basic Instructions > Commit",
+  "new": "docs/Formula-Cookbook.md # Formula Cookbook > Basic instructions > Commit"
+ },
+ {
+  "release": "1.2.0",
+  "score": 0.996,
+  "lid": "s00134",
+  "old": "docs/Gems,-Eggs-and-Perl-Modules.md # Gems, Eggs and Perl Modules > With system’s Python",
+  "new": "docs/Gems,-Eggs-and-Perl-Modules.md # Gems, Eggs and Perl Modules > Python packages (eggs) without sudo > With system’s Python"
+ },
+ {
+  "release": "1.2.0",
+  "score": 0.996,
+  "lid": "s00092",
+  "old": "docs/Formula-Cookbook.md # Basic Instructions > Specifying other formulae as dependencies",
+  "new": "docs/Formula-Cookbook.md # Formula Cookbook > Basic instructions > Specifying other formulae as dependencies"
+ },
+ {
+  "release": "1.2.0",
+  "score": 0.996,
+  "lid": "s00144",
+  "old": "docs/Homebrew-and-Python.md # Homebrew and Python > `site-packages` and the `PYTHONPATH`",
+  "new": "docs/Homebrew-and-Python.md # Python > `site-packages` and the `PYTHONPATH`"
+ },
+ {
+  "release": "1.2.0",
+  "score": 0.995,
+  "lid": "s00200",
+  "old": "docs/Node-for-Formula-Authors.md # Installation > Installing global style modules with `std_npm_install_args` to libexec",
+  "new": "docs/Node-for-Formula-Authors.md # Node for Formula Authors > Installation > Installing global style modules with `std_npm_install_args` to `libexec`"
+ },
+ {
+  "release": "1.2.0",
+  "score": 0.995,
+  "lid": "s00189",
+  "old": "docs/Maintainers-Avoiding-Burnout.md # 2. No Guilt About Leaving",
+  "new": "docs/Maintainers-Avoiding-Burnout.md # Maintainers: Avoiding Burnout > 2. No Guilt About Leaving"
+ },
+ {
+  "release": "1.2.0",
+  "score": 0.994,
+  "lid": "s00197",
+  "old": "docs/Node-for-Formula-Authors.md # Dependencies",
+  "new": "docs/Node-for-Formula-Authors.md # Node for Formula Authors > Dependencies"
+ },
+ {
+  "release": "1.2.0",
+  "score": 0.993,
+  "lid": "s00099",
+  "old": "docs/Formula-Cookbook.md # Basic Instructions > Add a test to the formula",
+  "new": "docs/Formula-Cookbook.md # Formula Cookbook > Basic instructions > Add a test to the formula"
+ },
+ {
+  "release": "1.2.0",
+  "score": 0.993,
+  "lid": "s00228",
+  "old": "docs/Python-for-Formula-Authors.md # Further down the rabbit hole > `--prefix` vs `--root`",
+  "new": "docs/Python-for-Formula-Authors.md # Python for Formula Authors > Further down the rabbit hole > `--prefix` vs `--root`"
+ },
+ {
+  "release": "1.2.0",
+  "score": 0.992,
+  "lid": "s00222",
+  "old": "docs/Python-for-Formula-Authors.md # Libraries > Python declarations",
+  "new": "docs/Python-for-Formula-Authors.md # Python for Formula Authors > Libraries > Python declarations"
+ },
+ {
+  "release": "1.2.0",
+  "score": 0.991,
+  "lid": "s00198",
+  "old": "docs/Node-for-Formula-Authors.md # Dependencies > Special requirements for native addons",
+  "new": "docs/Node-for-Formula-Authors.md # Node for Formula Authors > Dependencies > Special requirements for native addons"
+ },
+ {
+  "release": "1.2.0",
+  "score": 0.991,
+  "lid": "s00114",
+  "old": "docs/Formula-Cookbook.md # Advanced Formula Tricks > Compiler selection",
+  "new": "docs/Formula-Cookbook.md # Formula Cookbook > Advanced formula tricks > Compiler selection"
+ },
+ {
+  "release": "1.2.0",
+  "score": 0.989,
+  "lid": "s00217",
+  "old": "docs/Python-for-Formula-Authors.md # Applications > Installing",
+  "new": "docs/Python-for-Formula-Authors.md # Python for Formula Authors > Applications > Installing"
+ },
+ {
+  "release": "1.2.0",
+  "score": 0.987,
+  "lid": "s00148",
+  "old": "docs/Homebrew-and-Python.md # Homebrew and Python > Brewed Python modules",
+  "new": "docs/Homebrew-and-Python.md # Python > Brewed Python modules"
+ },
+ {
+  "release": "1.2.0",
+  "score": 0.986,
+  "lid": "s00107",
+  "old": "docs/Formula-Cookbook.md # Convenience Tools > `inreplace`",
+  "new": "docs/Formula-Cookbook.md # Formula Cookbook > Convenience tools > `inreplace`"
+ },
+ {
+  "release": "1.2.0",
+  "score": 0.986,
+  "lid": "s00196",
+  "old": "docs/Node-for-Formula-Authors.md # Download URL",
+  "new": "docs/Node-for-Formula-Authors.md # Node for Formula Authors > Download URL"
+ },
+ {
+  "release": "1.2.0",
+  "score": 0.985,
+  "lid": "s00271",
+  "old": "docs/brew-tap.md # brew tap > Formula duplicate names",
+  "new": "docs/brew-tap.md # Taps (third-party repositories) > Formula duplicate names"
+ },
+ {
+  "release": "1.2.0",
+  "score": 0.984,
+  "lid": "s00109",
+  "old": "docs/Formula-Cookbook.md # Convenience Tools > Creating the diff",
+  "new": "docs/Formula-Cookbook.md # Formula Cookbook > Patches > Creating the diff"
+ },
+ {
+  "release": "1.2.0",
+  "score": 0.984,
+  "lid": "s00216",
+  "old": "docs/Python-for-Formula-Authors.md # Applications > Python declarations",
+  "new": "docs/Python-for-Formula-Authors.md # Python for Formula Authors > Applications > Python declarations"
+ },
+ {
+  "release": "1.2.0",
+  "score": 0.983,
+  "lid": "s00098",
+  "old": "docs/Formula-Cookbook.md # Basic Instructions > Install the formula",
+  "new": "docs/Formula-Cookbook.md # Formula Cookbook > Basic instructions > Install the formula"
+ },
+ {
+  "release": "1.2.0",
+  "score": 0.983,
+  "lid": "s00122",
+  "old": "docs/Formula-Cookbook.md # Advanced Formula Tricks > Updating formulae",
+  "new": "docs/Formula-Cookbook.md # Formula Cookbook > Updating formulae"
+ },
+ {
+  "release": "1.2.0",
+  "score": 0.983,
+  "lid": "s00142",
+  "old": "docs/Homebrew-and-Python.md # Homebrew and Python > Setuptools, Pip, etc.",
+  "new": "docs/Homebrew-and-Python.md # Python > Setuptools, Pip, etc."
+ },
+ {
+  "release": "1.2.0",
+  "score": 0.98,
+  "lid": "s00227",
+  "old": "docs/Python-for-Formula-Authors.md # Further down the rabbit hole > What is `--single-version-externally-managed`?",
+  "new": "docs/Python-for-Formula-Authors.md # Python for Formula Authors > Further down the rabbit hole > What is `--single-version-externally-managed`?"
+ },
+ {
+  "release": "1.2.0",
+  "score": 0.977,
+  "lid": "s00011",
+  "old": "docs/Analytics.md # Homebrew's Anonymous Aggregate User Behaviour Analytics",
+  "new": "docs/Analytics.md # Anonymous Aggregate User Behaviour Analytics"
+ },
+ {
+  "release": "1.2.0",
+  "score": 0.977,
+  "lid": "s00081",
+  "old": "docs/FAQ.md # FAQ > Homebrew is a poor name, it is generic, why was it chosen?",
+  "new": "docs/FAQ.md # FAQ > Homebrew is a poor name, it's too generic, why was it chosen?"
+ },
+ {
+  "release": "1.2.0",
+  "score": 0.976,
+  "lid": "s00195",
+  "old": "docs/Node-for-Formula-Authors.md # Running `npm install`",
+  "new": "docs/Node-for-Formula-Authors.md # Node for Formula Authors > Running `npm install`"
+ },
+ {
+  "release": "1.2.0",
+  "score": 0.976,
+  "lid": "s00129",
+  "old": "docs/Formula-Cookbook.md # How to start over (reset to  upstream `master`)",
+  "new": "docs/Formula-Cookbook.md # Formula Cookbook > How to start over (reset to upstream `master`)"
+ },
+ {
+  "release": "1.2.0",
+  "score": 0.976,
+  "lid": "s00137",
+  "old": "docs/Gems,-Eggs-and-Perl-Modules.md # Gems, Eggs and Perl Modules > An Alternative",
+  "new": "docs/Gems,-Eggs-and-Perl-Modules.md # Gems, Eggs and Perl Modules > Rubygems without sudo > An alternative"
+ },
+ {
+  "release": "1.2.0",
+  "score": 0.975,
+  "lid": "s00136",
+  "old": "docs/Gems,-Eggs-and-Perl-Modules.md # Gems, Eggs and Perl Modules > With system’s Ruby",
+  "new": "docs/Gems,-Eggs-and-Perl-Modules.md # Gems, Eggs and Perl Modules > Rubygems without sudo > With system’s Ruby"
+ },
+ {
+  "release": "1.2.0",
+  "score": 0.973,
+  "lid": "s00213",
+  "old": "docs/Python-for-Formula-Authors.md # Running setup.py",
+  "new": "docs/Python-for-Formula-Authors.md # Python for Formula Authors > Running `setup.py`"
+ },
+ {
+  "release": "1.2.0",
+  "score": 0.97,
+  "lid": "s00106",
+  "old": "docs/Formula-Cookbook.md # Convenience Tools > `bin.install \"foo\"`",
+  "new": "docs/Formula-Cookbook.md # Formula Cookbook > Convenience tools > `bin.install \"foo\"`"
+ },
+ {
+  "release": "1.2.0",
+  "score": 0.97,
+  "lid": "s00139",
+  "old": "docs/Gems,-Eggs-and-Perl-Modules.md # Gems, Eggs and Perl Modules > Avoiding sudo altogether for Perl",
+  "new": "docs/Gems,-Eggs-and-Perl-Modules.md # Gems, Eggs and Perl Modules > Perl CPAN modules without sudo > Avoiding sudo altogether for Perl"
+ },
+ {
+  "release": "1.2.0",
+  "score": 0.969,
+  "lid": "s00088",
+  "old": "docs/Formula-Cookbook.md # Basic Instructions > Grab the URL",
+  "new": "docs/Formula-Cookbook.md # Formula Cookbook > Basic instructions > Grab the URL"
+ },
+ {
+  "release": "1.2.0",
+  "score": 0.964,
+  "lid": "s00001",
+  "old": "docs/Acceptable-Formulae.md # Acceptable Formulae > We try hard to avoid dupes in Homebrew/homebrew",
+  "new": "docs/Acceptable-Formulae.md # Acceptable Formulae > We try hard to avoid dupes in `homebrew/core`"
+ },
+ {
+  "release": "1.2.0",
+  "score": 0.964,
+  "lid": "s00185",
+  "old": "docs/Maintainer-Guidelines.md # Maintainer Guidelines > Common “Gotchas” > Duplicates > Add comments",
+  "new": "docs/Maintainer-Guidelines.md # Maintainer Guidelines > Common “gotchas” > Add comments"
+ },
+ {
+  "release": "1.2.0",
+  "score": 0.964,
+  "lid": "s00247",
+  "old": "docs/Tips-N'-Tricks.md # Tips N' Tricks > Quickly remove something from /usr/local",
+  "new": "docs/Tips-N'-Tricks.md # Tips and Tricks > Quickly remove something from `/usr/local`"
+ },
+ {
+  "release": "1.2.0",
+  "score": 0.962,
+  "lid": "s00090",
+  "old": "docs/Formula-Cookbook.md # Basic Instructions > Check the build system",
+  "new": "docs/Formula-Cookbook.md # Formula Cookbook > Basic instructions > Check the build system"
+ },
+ {
+  "release": "1.2.0",
+  "score": 0.956,
+  "lid": "s00246",
+  "old": "docs/Tips-N'-Tricks.md # Tips N' Tricks > Installing previous versions of formulae > Installing directly from pull-requests",
+  "new": "docs/Tips-N'-Tricks.md # Tips and Tricks > Installing previous versions of formulae > Installing directly from pull requests"
+ },
+ {
+  "release": "1.2.0",
+  "score": 0.955,
+  "lid": "s00250",
+  "old": "docs/Tips-N'-Tricks.md # Tips N' Tricks > Pre-downloading a file for a formula",
+  "new": "docs/Tips-N'-Tricks.md # Tips and Tricks > Pre-downloading a file for a formula"
+ },
+ {
+  "release": "1.2.0",
+  "score": 0.955,
+  "lid": "s00253",
+  "old": "docs/Tips-N'-Tricks.md # Tips N' Tricks > Installing stuff without the Xcode-CLT",
+  "new": "docs/Tips-N'-Tricks.md # Tips and Tricks > Installing stuff without the Xcode CLT"
+ },
+ {
+  "release": "1.2.0",
+  "score": 0.951,
+  "lid": "s00147",
+  "old": "docs/Homebrew-and-Python.md # Homebrew and Python > Policy for non-brewed Python bindings",
+  "new": "docs/Homebrew-and-Python.md # Python > Policy for non-brewed Python bindings"
+ },
+ {
+  "release": "1.2.0",
+  "score": 0.95,
+  "lid": "s00074",
+  "old": "docs/FAQ.md # FAQ > Why does Homebrew say sudo is bad? <a name=\"sudo\"></a>",
+  "new": "docs/FAQ.md # FAQ > Why does Homebrew say sudo is bad?"
+ },
+ {
+  "release": "1.2.0",
+  "score": 0.949,
+  "lid": "s00201",
+  "old": "docs/Node-for-Formula-Authors.md # Installation > Installing module dependencies locally with `local_npm_install_args`",
+  "new": "docs/Node-for-Formula-Authors.md # Node for Formula Authors > Installation > Installing module dependencies locally with `local_npm_install_args`"
+ },
+ {
+  "release": "1.2.0",
+  "score": 0.946,
+  "lid": "s00047",
+  "old": "docs/Common-Issues.md # Common Issues > invalid multibyte escape: /^037213/",
+  "new": "docs/Common-Issues.md # Common Issues > Ruby: `invalid multibyte escape: /^037213/`"
+ },
+ {
+  "release": "1.2.0",
+  "score": 0.945,
+  "lid": "s00087",
+  "old": "docs/Formula-Cookbook.md # Basic Instructions",
+  "new": "docs/Formula-Cookbook.md # Formula Cookbook > Basic instructions"
+ },
+ {
+  "release": "1.2.0",
+  "score": 0.943,
+  "lid": "s00032",
+  "old": "docs/Brew-Test-Bot-For-Core-Contributors.md # Brew Test Bot For Core Contributors > Homebrew Pull Requests",
+  "new": "docs/Brew-Test-Bot-For-Core-Contributors.md # Brew Test Bot For Core Contributors > Homebrew Core Pull Requests"
+ },
+ {
+  "release": "1.2.0",
+  "score": 0.94,
+  "lid": "s00251",
+  "old": "docs/Tips-N'-Tricks.md # Tips N' Tricks > Using Homebrew behind a proxy",
+  "new": "docs/Tips-N'-Tricks.md # Tips and Tricks > Using Homebrew behind a proxy"
+ },
+ {
+  "release": "1.2.0",
+  "score": 0.938,
+  "lid": "s00023",
+  "old": "docs/Bottles.md # Bottles > Bottle DSL (Domain Specific Language) > `root_url`",
+  "new": "docs/Bottles.md # Bottles (binary packages) > Bottle DSL (Domain Specific Language) > Root URL (`root_url`)"
+ },
+ {
+  "release": "1.2.0",
+  "score": 0.938,
+  "lid": "s00029",
+  "old": "docs/Bottles.md # Bottles > Formula DSL > `pour_bottle?`",
+  "new": "docs/Bottles.md # Bottles (binary packages) > Formula DSL > Pour bottle (`pour_bottle?`)"
+ },
+ {
+  "release": "1.2.0",
+  "score": 0.934,
+  "lid": "s00248",
+  "old": "docs/Tips-N'-Tricks.md # Tips N' Tricks > Activate a previously installed version of a formula",
+  "new": "docs/Tips-N'-Tricks.md # Tips and Tricks > Activate a previously installed version of a formula"
+ },
+ {
+  "release": "1.2.0",
+  "score": 0.933,
+  "lid": "s00254",
+  "old": "docs/Tips-N'-Tricks.md # Tips N' Tricks > Install only a formula's dependencies (not the formula)",
+  "new": "docs/Tips-N'-Tricks.md # Tips and Tricks > Install only a formula's dependencies (not the formula)"
+ },
+ {
+  "release": "1.2.0",
+  "score": 0.932,
+  "lid": "s00126",
+  "old": "docs/Formula-Cookbook.md # Troubleshooting for people writing new formulae > Still won’t work?",
+  "new": "docs/Formula-Cookbook.md # Formula Cookbook > Troubleshooting for people writing new formulae > Still won’t work?"
+ },
+ {
+  "release": "1.2.0",
+  "score": 0.92,
+  "lid": "s00027",
+  "old": "docs/Bottles.md # Bottles > Bottle DSL (Domain Specific Language) > `sha256`",
+  "new": "docs/Bottles.md # Bottles (binary packages) > Bottle DSL (Domain Specific Language) > Checksum (`sha256`)"
+ },
+ {
+  "release": "1.2.0",
+  "score": 0.917,
+  "lid": "s00020",
+  "old": "docs/Bottles.md # Bottles > Bottle Creation",
+  "new": "docs/Bottles.md # Bottles (binary packages) > Creation"
+ },
+ {
+  "release": "1.2.0",
+  "score": 0.917,
+  "lid": "s00021",
+  "old": "docs/Bottles.md # Bottles > Bottle Format",
+  "new": "docs/Bottles.md # Bottles (binary packages) > Format"
+ },
+ {
+  "release": "1.2.0",
+  "score": 0.917,
+  "lid": "s00024",
+  "old": "docs/Bottles.md # Bottles > Bottle DSL (Domain Specific Language) > `cellar`",
+  "new": "docs/Bottles.md # Bottles (binary packages) > Bottle DSL (Domain Specific Language) > Cellar (`cellar`)"
+ },
+ {
+  "release": "1.2.0",
+  "score": 0.917,
+  "lid": "s00025",
+  "old": "docs/Bottles.md # Bottles > Bottle DSL (Domain Specific Language) > `prefix`",
+  "new": "docs/Bottles.md # Bottles (binary packages) > Bottle DSL (Domain Specific Language) > Prefix (`prefix`)"
+ },
+ {
+  "release": "1.2.0",
+  "score": 0.903,
+  "lid": "s00008",
+  "old": "docs/Acceptable-Formulae.md # Acceptable Formulae > Niche (or self-submitted) Stuff<a name=\"Niche_Stuff\"></a>",
+  "new": "docs/Acceptable-Formulae.md # Acceptable Formulae > Niche (or self-submitted) stuff"
+ },
+ {
+  "release": "1.2.0",
+  "score": 0.896,
+  "lid": "s00019",
+  "old": "docs/Bottles.md # Bottles > Bottle Usage",
+  "new": "docs/Bottles.md # Bottles (binary packages) > Usage"
+ },
+ {
+  "release": "1.2.0",
+  "score": 0.896,
+  "lid": "s00224",
+  "old": "docs/Python-for-Formula-Authors.md # Libraries > Dependencies",
+  "new": "docs/Python-for-Formula-Authors.md # Python for Formula Authors > Libraries > Dependencies"
+ },
+ {
+  "release": "1.2.0",
+  "score": 0.891,
+  "lid": "s00104",
+  "old": "docs/Formula-Cookbook.md # Basic Instructions > Push",
+  "new": "docs/Formula-Cookbook.md # Formula Cookbook > Basic instructions > Push"
+ },
+ {
+  "release": "1.2.0",
+  "score": 0.884,
+  "lid": "s00133",
+  "old": "docs/Gems,-Eggs-and-Perl-Modules.md # Gems, Eggs and Perl Modules > With a brewed Python - you don’t need sudo",
+  "new": "docs/Gems,-Eggs-and-Perl-Modules.md # Gems, Eggs and Perl Modules > Python packages (eggs) without sudo > With a brewed Python"
+ },
+ {
+  "release": "1.2.0",
+  "score": 0.881,
+  "lid": "s00143",
+  "old": "docs/Homebrew-and-Python.md # Homebrew and Python > Setuptools, Pip, etc. > Note on `pip install --user`",
+  "new": "docs/Homebrew-and-Python.md # Python > Setuptools, Pip, etc. > Note on `pip install --user`"
+ },
+ {
+  "release": "1.2.0",
+  "score": 0.875,
+  "lid": "s00026",
+  "old": "docs/Bottles.md # Bottles > Bottle DSL (Domain Specific Language) > `rebuild`",
+  "new": "docs/Bottles.md # Bottles (binary packages) > Bottle DSL (Domain Specific Language) > Rebuild version (`rebuild`)"
+ },
+ {
+  "release": "1.2.0",
+  "score": 0.873,
+  "lid": "s00234",
+  "old": "docs/Querying-Brew.md # Querying Brew > Examples > Prety-print a single formula's info",
+  "new": "docs/Querying-Brew.md # Querying `brew` > Examples > Pretty-print a single formula's info"
+ },
+ {
+  "release": "1.2.0",
+  "score": 0.863,
+  "lid": "s00269",
+  "old": "docs/brew-tap.md # brew tap > The command",
+  "new": "docs/brew-tap.md # Taps (third-party repositories) > The command (`brew tap`)"
+ },
+ {
+  "release": "1.2.0",
+  "score": 0.781,
+  "lid": "s00018",
+  "old": "docs/Bottles.md # Bottles",
+  "new": "docs/Bottles.md # Bottles (binary packages)"
+ },
+ {
+  "release": "1.2.0",
+  "score": 0.774,
+  "lid": "s00117",
+  "old": "docs/Formula-Cookbook.md # Advanced Formula Tricks > Just moving some files > Variables for directory locations",
+  "new": "docs/Formula-Cookbook.md # Formula Cookbook > Advanced formula tricks > Just moving some files > Variables for directory locations"
+ },
+ {
+  "release": "1.2.0",
+  "score": 0.756,
+  "lid": "s00268",
+  "old": "docs/brew-tap.md # brew tap",
+  "new": "docs/brew-tap.md # Taps (third-party repositories)"
+ },
+ {
+  "release": "1.2.0",
+  "score": 0.75,
+  "lid": "s00012",
+  "old": "docs/Analytics.md # Homebrew's Anonymous Aggregate User Behaviour Analytics > Why?",
+  "new": "docs/Analytics.md # Anonymous Aggregate User Behaviour Analytics > Why?"
+ },
+ {
+  "release": "1.2.0",
+  "score": 0.75,
+  "lid": "s00015",
+  "old": "docs/Analytics.md # Homebrew's Anonymous Aggregate User Behaviour Analytics > Who?",
+  "new": "docs/Analytics.md # Anonymous Aggregate User Behaviour Analytics > Who?"
+ },
+ {
+  "release": "1.2.0",
+  "score": 0.75,
+  "lid": "s00140",
+  "old": "docs/Homebrew-and-Python.md # Homebrew and Python > Overview",
+  "new": "docs/Homebrew-and-Python.md # Python"
+ },
+ {
+  "release": "1.2.0",
+  "score": 0.747,
+  "lid": "s00212",
+  "old": "docs/Python-for-Formula-Authors.md # Introduction",
+  "new": "docs/Python-for-Formula-Authors.md # Python for Formula Authors"
+ },
+ {
+  "release": "1.2.0",
+  "score": 0.747,
+  "lid": "s00013",
+  "old": "docs/Analytics.md # Homebrew's Anonymous Aggregate User Behaviour Analytics > What?",
+  "new": "docs/Analytics.md # Anonymous Aggregate User Behaviour Analytics > What?"
+ },
+ {
+  "release": "1.2.0",
+  "score": 0.716,
+  "lid": "s00062",
+  "old": "docs/External-Commands.md # External Commands > SEE ALSO",
+  "new": "docs/Manpage.md # SEE ALSO"
+ },
+ {
+  "release": "1.2.0",
+  "score": 0.706,
+  "lid": "s00016",
+  "old": "docs/Analytics.md # Homebrew's Anonymous Aggregate User Behaviour Analytics > How?",
+  "new": "docs/Analytics.md # Anonymous Aggregate User Behaviour Analytics > How?"
+ },
+ {
+  "release": "1.2.0",
+  "score": 0.684,
+  "lid": "s00135",
+  "old": "docs/Gems,-Eggs-and-Perl-Modules.md # Gems, Eggs and Perl Modules > Using virtualenv - works with brewed and system’s Python",
+  "new": "docs/Gems,-Eggs-and-Perl-Modules.md # Gems, Eggs and Perl Modules > Python packages (eggs) without sudo > Using virtualenv - works with brewed and system’s Python"
+ },
+ {
+  "release": "1.2.0",
+  "score": 0.664,
+  "lid": "s00245",
+  "old": "docs/Tips-N'-Tricks.md # Tips N' Tricks > Installing previous versions of formulae",
+  "new": "docs/Tips-N'-Tricks.md # Tips and Tricks > Installing previous versions of formulae"
+ },
+ {
+  "release": "1.2.0",
+  "score": 0.641,
+  "lid": "s00120",
+  "old": "docs/Formula-Cookbook.md # Advanced Formula Tricks > Handling files that should persist over formula upgrades",
+  "new": "docs/Formula-Cookbook.md # Formula Cookbook > Advanced formula tricks > Handling files that should persist over formula upgrades"
+ },
+ {
+  "release": "1.2.0",
+  "score": 0.633,
+  "lid": "s00138",
+  "old": "docs/Gems,-Eggs-and-Perl-Modules.md # Gems, Eggs and Perl Modules > It doesn’t work! I get some “permissions” error when I try to install stuff!",
+  "new": "docs/Gems,-Eggs-and-Perl-Modules.md # Gems, Eggs and Perl Modules > Perl CPAN modules without sudo"
+ },
+ {
+  "release": "1.2.0",
+  "score": 0.567,
+  "lid": "s00039",
+  "old": "docs/Checksum_Deprecation.md # Checksum Deprecation > Moving forwards on SHA1.",
+  "new": "docs/Checksum_Deprecation.md # MD5 and SHA-1 Deprecation"
+ },
+ {
+  "release": "1.4.0",
+  "score": 0.913,
+  "lid": "s00213",
+  "old": "docs/Python-for-Formula-Authors.md # Python for Formula Authors > Running `setup.py`",
+  "new": "docs/Python-for-Formula-Authors.md # Python for Formula Authors > Further down the rabbit hole > Running `setup.py`"
+ },
+ {
+  "release": "1.6.0",
+  "score": 0.95,
+  "lid": "s00176",
+  "old": "docs/Interesting-Taps-and-Forks.md # Interesting Taps & Forks > Interesting forks",
+  "new": "docs/Interesting-Taps-and-Forks.md # Interesting Taps & Forks > Unsupported interesting forks"
+ },
+ {
+  "release": "1.6.0",
+  "score": 0.903,
+  "lid": "s00141",
+  "old": "docs/Homebrew-and-Python.md # Python > Python 2.x or Python 3.x",
+  "new": "docs/Homebrew-and-Python.md # Python > Python 3.x or Python 2.x"
+ },
+ {
+  "release": "1.6.0",
+  "score": 0.858,
+  "lid": "s00175",
+  "old": "docs/Interesting-Taps-and-Forks.md # Interesting Taps & Forks > Other interesting taps",
+  "new": "docs/Interesting-Taps-and-Forks.md # Interesting Taps & Forks > Unsupported interesting taps"
+ },
+ {
+  "release": "1.8.0",
+  "score": 0.833,
+  "lid": "s00058",
+  "old": "docs/External-Commands.md # External Commands > User-submitted commands > brew-livecheck",
+  "new": "docs/External-Commands.md # External Commands > Homebrew organisation external commands > homebrew-livecheck"
+ },
+ {
+  "release": "1.8.0",
+  "score": 0.796,
+  "lid": "s00057",
+  "old": "docs/External-Commands.md # External Commands > User-submitted commands",
+  "new": "docs/External-Commands.md # External Commands > Unofficial external commands"
+ },
+ {
+  "release": "2.0.0",
+  "score": 0.917,
+  "lid": "s00169",
+  "old": "docs/Installation.md # Installation > Requirements",
+  "new": "docs/Installation.md # Installation > macOS Requirements"
+ },
+ {
+  "release": "2.0.0",
+  "score": 0.9,
+  "lid": "s00330",
+  "old": "docs/Manpage.md # DEVELOPER COMMANDS > `pull` [`options`] `patch sources`",
+  "new": "docs/Manpage.md # DEVELOPER COMMANDS > `pull` [`options`] `patch`"
+ },
+ {
+  "release": "2.0.0",
+  "score": 0.815,
+  "lid": "s00332",
+  "old": "docs/Manpage.md # DEVELOPER COMMANDS > `ruby` [`ruby options`]",
+  "new": "docs/Manpage.md # DEVELOPER COMMANDS > `ruby` [`-e`]:"
+ },
+ {
+  "release": "2.0.0",
+  "score": 0.708,
+  "lid": "s00344",
+  "old": "docs/Linuxbrew.md # Linuxbrew > Dependencies",
+  "new": "docs/Linuxbrew.md # Linuxbrew > Linux/WSL Requirements"
+ },
+ {
+  "release": "2.0.0",
+  "score": 0.683,
+  "lid": "s00329",
+  "old": "docs/Manpage.md # DEVELOPER COMMANDS > `prof` [`ruby options`]",
+  "new": "docs/Manpage.md # DEVELOPER COMMANDS > `prof` `command`"
+ },
+ {
+  "release": "2.1.0",
+  "score": 0.985,
+  "lid": "s00343",
+  "old": "docs/Linuxbrew.md # Linuxbrew > Install",
+  "new": "docs/Homebrew-on-Linux.md # Install"
+ },
+ {
+  "release": "2.1.0",
+  "score": 0.982,
+  "lid": "s00349",
+  "old": "docs/Linuxbrew.md # Linuxbrew > Alternative Installation",
+  "new": "docs/Homebrew-on-Linux.md # Alternative Installation"
+ },
+ {
+  "release": "2.1.0",
+  "score": 0.961,
+  "lid": "s00348",
+  "old": "docs/Linuxbrew.md # Linuxbrew > Linux/WSL Requirements > 32-bit x86",
+  "new": "docs/Homebrew-on-Linux.md # Linux/WSL Requirements > 32-bit x86"
+ },
+ {
+  "release": "2.1.0",
+  "score": 0.875,
+  "lid": "s00405",
+  "old": "docs/Manpage.md # COMMANDS > `--cache` [`formula`]",
+  "new": "docs/Manpage.md # COMMANDS > `--cellar` [`formula`]"
+ },
+ {
+  "release": "2.1.0",
+  "score": 0.85,
+  "lid": "s00408",
+  "old": "docs/Manpage.md # COMMANDS > `--repository` [`formula`]",
+  "new": "docs/Manpage.md # COMMANDS > `--repository` [`user`*`/`*`repo`]"
+ },
+ {
+  "release": "2.1.0",
+  "score": 0.817,
+  "lid": "s00372",
+  "old": "docs/Manpage.md # COMMANDS > `info` [`formula`]",
+  "new": "docs/Manpage.md # COMMANDS > `info` [`options`] [`formula`]"
+ },
+ {
+  "release": "2.1.0",
+  "score": 0.787,
+  "lid": "s00056",
+  "old": "docs/External-Commands.md # External Commands > Command types > Shell scripts",
+  "new": "docs/External-Commands.md # External Commands > Command types > Other executable scripts"
+ },
+ {
+  "release": "2.1.0",
+  "score": 0.774,
+  "lid": "s00350",
+  "old": "docs/Linuxbrew.md # Linuxbrew > Linuxbrew Community",
+  "new": "docs/Homebrew-on-Linux.md # Homebrew on Linux Community"
+ },
+ {
+  "release": "2.1.0",
+  "score": 0.716,
+  "lid": "s00341",
+  "old": "docs/Linuxbrew.md # Linuxbrew",
+  "new": "docs/Homebrew-on-Linux.md # Homebrew on Linux"
+ },
+ {
+  "release": "2.1.0",
+  "score": 0.541,
+  "lid": "s00347",
+  "old": "docs/Linuxbrew.md # Linuxbrew > Linux/WSL Requirements > Raspberry Pi",
+  "new": "docs/Homebrew-on-Linux.md # Linux/WSL Requirements > ARM"
+ },
+ {
+  "release": "2.2.0",
+  "score": 0.964,
+  "lid": "s00408",
+  "old": "docs/Manpage.md # COMMANDS > `--repository` [`user`*`/`*`repo`]",
+  "new": "docs/Manpage.md # COMMANDS > `--repository`, `--repo` [`user`*`/`*`repo`]"
+ },
+ {
+  "release": "2.2.0",
+  "score": 0.917,
+  "lid": "s00400",
+  "old": "docs/Manpage.md # COMMANDS > `update` [`options`]",
+  "new": "docs/Manpage.md # COMMANDS > `update`, `up` [`options`]"
+ },
+ {
+  "release": "2.2.0",
+  "score": 0.911,
+  "lid": "s00375",
+  "old": "docs/Manpage.md # COMMANDS > `ln`, `link` [`options`] `formula`",
+  "new": "docs/Manpage.md # COMMANDS > `link`, `ln` [`options`] `formula`"
+ },
+ {
+  "release": "2.2.0",
+  "score": 0.91,
+  "lid": "s00376",
+  "old": "docs/Manpage.md # COMMANDS > `list`, `ls` [`options`]",
+  "new": "docs/Manpage.md # COMMANDS > `list`, `ls` [`options`] [`formula`]"
+ },
+ {
+  "release": "2.2.0",
+  "score": 0.816,
+  "lid": "s00379",
+  "old": "docs/Manpage.md # COMMANDS > `missing` [`options`] [`formule`]",
+  "new": "docs/Manpage.md # COMMANDS > `missing` [`options`] [`formula`]"
+ },
+ {
+  "release": "2.2.0",
+  "score": 0.801,
+  "lid": "s00359",
+  "old": "docs/Manpage.md # COMMANDS > `analytics` [`on`|`off`|`state`|`regenerate-uuid`]",
+  "new": "docs/Manpage.md # COMMANDS > `analytics` [`subcommand`]"
+ },
+ {
+  "release": "2.2.0",
+  "score": 0.78,
+  "lid": "s00332",
+  "old": "docs/Manpage.md # DEVELOPER COMMANDS > `ruby` [`-e`]:",
+  "new": "docs/Manpage.md # DEVELOPER COMMANDS > `ruby` (`-e` `text`|`file`)"
+ },
+ {
+  "release": "2.2.0",
+  "score": 0.742,
+  "lid": "s00271",
+  "old": "docs/Taps.md # Taps (third-party repositories) > Formula duplicate names",
+  "new": "docs/Taps.md # Taps (third-party repositories) > Formula with duplicate names"
+ },
+ {
+  "release": "2.3.0",
+  "score": 0.95,
+  "lid": "s00135",
+  "old": "docs/Gems,-Eggs-and-Perl-Modules.md # Gems, Eggs and Perl Modules > Python packages (eggs) without sudo > Using virtualenv (works with brewed and system’s Python)",
+  "new": "docs/Gems,-Eggs-and-Perl-Modules.md # Gems, Eggs and Perl Modules > Using virtualenv (with system Python)"
+ },
+ {
+  "release": "2.3.0",
+  "score": 0.95,
+  "lid": "s00151",
+  "old": "docs/How-To-Open-a-Homebrew-Pull-Request.md # How To Open a Homebrew Pull Request (and get it merged)",
+  "new": "docs/How-To-Open-a-Homebrew-Pull-Request.md # How To Open a Homebrew Pull Request"
+ },
+ {
+  "release": "2.3.0",
+  "score": 0.95,
+  "lid": "s00381",
+  "old": "docs/Manpage.md # COMMANDS > `outdated` [`options`]",
+  "new": "docs/Manpage.md # COMMANDS > `outdated` [`options`] [`formula`]"
+ },
+ {
+  "release": "2.3.0",
+  "score": 0.95,
+  "lid": "s00406",
+  "old": "docs/Manpage.md # COMMANDS > `--env` [`options`]",
+  "new": "docs/Manpage.md # COMMANDS > `--env` [`options`] [`formula`]"
+ },
+ {
+  "release": "2.3.0",
+  "score": 0.875,
+  "lid": "s00344",
+  "old": "docs/Homebrew-on-Linux.md # Linux/WSL Requirements",
+  "new": "docs/Homebrew-on-Linux.md # Requirements"
+ },
+ {
+  "release": "2.3.0",
+  "score": 0.85,
+  "lid": "s00134",
+  "old": "docs/Gems,-Eggs-and-Perl-Modules.md # Gems, Eggs and Perl Modules > Python packages (eggs) without sudo > With system’s Python",
+  "new": "docs/Gems,-Eggs-and-Perl-Modules.md # Gems, Eggs and Perl Modules > Python packages (eggs) without sudo using system’s Python"
+ },
+ {
+  "release": "2.3.0",
+  "score": 0.81,
+  "lid": "s00347",
+  "old": "docs/Homebrew-on-Linux.md # Linux/WSL Requirements > ARM",
+  "new": "docs/Homebrew-on-Linux.md # Requirements > ARM"
+ },
+ {
+  "release": "2.3.0",
+  "score": 0.502,
+  "lid": "s00141",
+  "old": "docs/Homebrew-and-Python.md # Python > Python 3.x or Python 2.x",
+  "new": "docs/Homebrew-and-Python.md # Python > Python 3.x"
+ },
+ {
+  "release": "2.4.0",
+  "score": 0.742,
+  "lid": "s00111",
+  "old": "docs/Formula-Cookbook.md # Formula Cookbook > Advanced formula tricks > Unstable versions (`devel`, `head`)",
+  "new": "docs/Formula-Cookbook.md # Formula Cookbook > Advanced formula tricks > Unstable versions (`head`)"
+ },
+ {
+  "release": "2.5.0",
+  "score": 0.993,
+  "lid": "s00347",
+  "old": "docs/Homebrew-on-Linux.md # Requirements > ARM",
+  "new": "docs/Homebrew-on-Linux.md # Homebrew on Linux > Requirements > ARM"
+ },
+ {
+  "release": "2.5.0",
+  "score": 0.992,
+  "lid": "s00343",
+  "old": "docs/Homebrew-on-Linux.md # Install",
+  "new": "docs/Homebrew-on-Linux.md # Homebrew on Linux > Install"
+ },
+ {
+  "release": "2.5.0",
+  "score": 0.977,
+  "lid": "s00436",
+  "old": "docs/Manpage.md # DEVELOPER COMMANDS > `bump-revision` [`options`] `formula`",
+  "new": "docs/Manpage.md # DEVELOPER COMMANDS > `bump-revision` [`options`] `formula` [`formula` ...]"
+ },
+ {
+  "release": "2.5.0",
+  "score": 0.95,
+  "lid": "s00076",
+  "old": "docs/FAQ.md # FAQ > Why haven’t you pulled my pull request?",
+  "new": "docs/FAQ.md # FAQ > Why haven’t you merged my pull request?"
+ },
+ {
+  "release": "2.5.0",
+  "score": 0.944,
+  "lid": "s00376",
+  "old": "docs/Manpage.md # COMMANDS > `list`, `ls` [`options`] [`formula`]",
+  "new": "docs/Manpage.md # COMMANDS > `list`, `ls` [`options`] [`formula|cask`]"
+ },
+ {
+  "release": "2.5.0",
+  "score": 0.921,
+  "lid": "s00402",
+  "old": "docs/Manpage.md # COMMANDS > `upgrade` [`options`] [`formula`]",
+  "new": "docs/Manpage.md # COMMANDS > `upgrade` [`options`] [`formula`|`cask`]"
+ },
+ {
+  "release": "2.5.0",
+  "score": 0.884,
+  "lid": "s00387",
+  "old": "docs/Manpage.md # DEVELOPER COMMANDS > `sh` [`options`]",
+  "new": "docs/Manpage.md # DEVELOPER COMMANDS > `sh` [`options`] [`file`]"
+ },
+ {
+  "release": "2.5.0",
+  "score": 0.855,
+  "lid": "s00404",
+  "old": "docs/Manpage.md # COMMANDS > `--cache` [`options`] [`formula`]",
+  "new": "docs/Manpage.md # COMMANDS > `--cache` [`options`] [`formula|cask`]"
+ },
+ {
+  "release": "2.5.0",
+  "score": 0.751,
+  "lid": "s00381",
+  "old": "docs/Manpage.md # COMMANDS > `outdated` [`options`] [`formula`]",
+  "new": "docs/Manpage.md # COMMANDS > `outdated` [`options`] [`formula`|`cask`]"
+ },
+ {
+  "release": "2.5.0",
+  "score": 0.7,
+  "lid": "s00400",
+  "old": "docs/Manpage.md # COMMANDS > `update`, `up` [`options`]",
+  "new": "docs/Manpage.md # COMMANDS > `update` [`options`]"
+ },
+ {
+  "release": "2.6.0",
+  "score": 0.918,
+  "lid": "s00318",
+  "old": "docs/Manpage.md # DEVELOPER COMMANDS > `audit` [`options`] [`formula`]",
+  "new": "docs/Manpage.md # DEVELOPER COMMANDS > `audit` [`options`] [`formula`|`cask`]"
+ },
+ {
+  "release": "2.6.0",
+  "score": 0.913,
+  "lid": "s00372",
+  "old": "docs/Manpage.md # COMMANDS > `info` [`options`] [`formula`]",
+  "new": "docs/Manpage.md # COMMANDS > `info` [`options`] [`formula`|`cask`]"
+ },
+ {
+  "release": "2.6.0",
+  "score": 0.908,
+  "lid": "s00373",
+  "old": "docs/Manpage.md # COMMANDS > `install` [`options`] `formula`",
+  "new": "docs/Manpage.md # COMMANDS > `install` [`options`] `formula`|`cask`"
+ },
+ {
+  "release": "2.6.0",
+  "score": 0.852,
+  "lid": "s00371",
+  "old": "docs/Manpage.md # COMMANDS > `home` [`formula`]",
+  "new": "docs/Manpage.md # COMMANDS > `home` [`formula`|`cask`]"
+ },
+ {
+  "release": "2.6.0",
+  "score": 0.844,
+  "lid": "s00385",
+  "old": "docs/Manpage.md # COMMANDS > `reinstall` [`options`] `formula`",
+  "new": "docs/Manpage.md # COMMANDS > `reinstall` [`options`] `formula`|`cask`"
+ },
+ {
+  "release": "2.6.0",
+  "score": 0.723,
+  "lid": "s00322",
+  "old": "docs/Manpage.md # DEVELOPER COMMANDS > `edit` [`formula`]",
+  "new": "docs/Manpage.md # DEVELOPER COMMANDS > `edit` [`formula`|`cask`]"
+ },
+ {
+  "release": "2.6.0",
+  "score": 0.702,
+  "lid": "s00460",
+  "old": "docs/Manpage.md # COMMANDS > `cask` `command` [`options`] [`cask`]",
+  "new": "docs/Manpage.md # GLOBAL CASK OPTIONS"
+ },
+ {
+  "release": "2.6.0",
+  "score": 0.69,
+  "lid": "s00274",
+  "old": "docs/FAQ.md # FAQ > Why was a formula deleted?",
+  "new": "docs/FAQ.md # FAQ > Why was a formula deleted or disabled?"
+ },
+ {
+  "release": "2.6.0",
+  "score": 0.617,
+  "lid": "s00395",
+  "old": "docs/Manpage.md # COMMANDS > `uninstall`, `rm`, `remove` [`options`] `formula`",
+  "new": "docs/Manpage.md # COMMANDS > `uninstall`, `rm`, `remove` [`options`] `formula`|`cask`"
+ },
+ {
+  "release": "2.6.0",
+  "score": 0.515,
+  "lid": "s00065",
+  "old": "docs/FAQ.md # FAQ > How do I uninstall old versions of a formula?",
+  "new": "docs/FAQ.md # FAQ > How can I keep old versions of a formula when upgrading?"
+ },
+ {
+  "release": "2.7.0",
+  "score": 0.875,
+  "lid": "s00463",
+  "old": "docs/Manpage.md # DEVELOPER COMMANDS > `livecheck` [`formulae`]",
+  "new": "docs/Manpage.md # DEVELOPER COMMANDS > `livecheck` [`formulae`|`casks`]"
+ },
+ {
+  "release": "2.7.0",
+  "score": 0.627,
+  "lid": "s00470",
+  "old": "docs/Typechecking.md # Type Checking With Sorbet > Sorbet elements in the Homebrew Codebase",
+  "new": "docs/Typechecking.md # Type Checking With Sorbet > Sorbet in the Homebrew Codebase > The [`Library/Homebrew/sorbet`] Directory"
+ },
+ {
+  "release": "3.0.0",
+  "score": 0.981,
+  "lid": "s00485",
+  "old": "docs/Manpage.md # DEVELOPER COMMANDS > `dispatch-build-bottle` [`options`] `formula` [`formula` ...]",
+  "new": "docs/Manpage.md # DEVELOPER COMMANDS > `dispatch-build-bottle` [`options`] `formula` [...]"
+ },
+ {
+  "release": "3.0.0",
+  "score": 0.977,
+  "lid": "s00389",
+  "old": "docs/Manpage.md # DEVELOPER COMMANDS > `style` [`options`] [`file`|`tap`|`formula`]",
+  "new": "docs/Manpage.md # DEVELOPER COMMANDS > `style` [`options`] [`file`|`tap`|`formula`|`cask` ...]"
+ },
+ {
+  "release": "3.0.0",
+  "score": 0.972,
+  "lid": "s00372",
+  "old": "docs/Manpage.md # COMMANDS > `info` [`options`] [`formula`|`cask`]",
+  "new": "docs/Manpage.md # COMMANDS > `info`, `abv` [`options`] [`formula`|`cask` ...]"
+ },
+ {
+  "release": "3.0.0",
+  "score": 0.964,
+  "lid": "s00365",
+  "old": "docs/Manpage.md # COMMANDS > `deps` [`options`] [`formula`]",
+  "new": "docs/Manpage.md # COMMANDS > `deps` [`options`] [`formula`|`cask` ...]"
+ },
+ {
+  "release": "3.0.0",
+  "score": 0.964,
+  "lid": "s00463",
+  "old": "docs/Manpage.md # DEVELOPER COMMANDS > `livecheck` [`formulae`|`casks`]",
+  "new": "docs/Manpage.md # DEVELOPER COMMANDS > `livecheck` [`options`] [`formula`|`cask` ...]"
+ },
+ {
+  "release": "3.0.0",
+  "score": 0.964,
+  "lid": "s00410",
+  "old": "docs/Manpage.md # DEVELOPER COMMANDS > `vendor-gems`",
+  "new": "docs/Manpage.md # DEVELOPER COMMANDS > `vendor-gems` [*`--update`*`=`]"
+ },
+ {
+  "release": "3.0.0",
+  "score": 0.956,
+  "lid": "s00447",
+  "old": "docs/Manpage.md # DEVELOPER COMMANDS > `pr-publish` [`options`] `pull_request` [`pull_request` ...]",
+  "new": "docs/Manpage.md # DEVELOPER COMMANDS > `pr-publish` [`options`] `pull_request` [...]"
+ },
+ {
+  "release": "3.0.0",
+  "score": 0.956,
+  "lid": "s00448",
+  "old": "docs/Manpage.md # DEVELOPER COMMANDS > `pr-pull` [`options`] `pull_request` [`pull_request` ...]",
+  "new": "docs/Manpage.md # DEVELOPER COMMANDS > `pr-pull` [`options`] `pull_request` [...]"
+ },
+ {
+  "release": "3.0.0",
+  "score": 0.95,
+  "lid": "s00366",
+  "old": "docs/Manpage.md # COMMANDS > `desc` [`options`] (`text`|`/`*`text`*`/`|`formula`)",
+  "new": "docs/Manpage.md # COMMANDS > `desc` [`options`] `formula`|`text`|`/`*`regex`*`/` [...]"
+ },
+ {
+  "release": "3.0.0",
+  "score": 0.95,
+  "lid": "s00375",
+  "old": "docs/Manpage.md # COMMANDS > `link`, `ln` [`options`] `formula`",
+  "new": "docs/Manpage.md # COMMANDS > `link`, `ln` [`options`] `installed_formula` [...]"
+ },
+ {
+  "release": "3.0.0",
+  "score": 0.95,
+  "lid": "s00486",
+  "old": "docs/Manpage.md # DEVELOPER COMMANDS > `mirror` `formula`",
+  "new": "docs/Manpage.md # DEVELOPER COMMANDS > `mirror` [`options`] `formula` [...]"
+ },
+ {
+  "release": "3.0.0",
+  "score": 0.943,
+  "lid": "s00369",
+  "old": "docs/Manpage.md # COMMANDS > `fetch` [`options`] `formula`",
+  "new": "docs/Manpage.md # COMMANDS > `fetch` [`options`] `formula`|`cask` [...]"
+ },
+ {
+  "release": "3.0.0",
+  "score": 0.938,
+  "lid": "s00395",
+  "old": "docs/Manpage.md # COMMANDS > `uninstall`, `rm`, `remove` [`options`] `formula`|`cask`",
+  "new": "docs/Manpage.md # COMMANDS > `uninstall`, `remove`, `rm` [`options`] `installed_formula`|`installed_cask` [...]"
+ },
+ {
+  "release": "3.0.0",
+  "score": 0.938,
+  "lid": "s00484",
+  "old": "docs/Manpage.md # DEVELOPER COMMANDS > `cat` `formula`|`cask`",
+  "new": "docs/Manpage.md # DEVELOPER COMMANDS > `cat` [`--formula`] [`--cask`] `formula`|`cask`"
+ },
+ {
+  "release": "3.0.0",
+  "score": 0.938,
+  "lid": "s00322",
+  "old": "docs/Manpage.md # DEVELOPER COMMANDS > `edit` [`formula`|`cask`]",
+  "new": "docs/Manpage.md # DEVELOPER COMMANDS > `edit` [`--formula`] [`--cask`] [`formula`|`cask` ...]"
+ },
+ {
+  "release": "3.0.0",
+  "score": 0.938,
+  "lid": "s00326",
+  "old": "docs/Manpage.md # DEVELOPER COMMANDS > `linkage` [`options`] [`formula`]",
+  "new": "docs/Manpage.md # DEVELOPER COMMANDS > `linkage` [`options`] [`installed_formula` ...]"
+ },
+ {
+  "release": "3.0.0",
+  "score": 0.932,
+  "lid": "s00392",
+  "old": "docs/Manpage.md # COMMANDS > `tap-info` [`options`] [`tap`]",
+  "new": "docs/Manpage.md # COMMANDS > `tap-info` [`--installed`] [`--json`] [`tap` ...]"
+ },
+ {
+  "release": "3.0.0",
+  "score": 0.917,
+  "lid": "s00364",
+  "old": "docs/Manpage.md # COMMANDS > `config`",
+  "new": "docs/Manpage.md # COMMANDS > `config`, `--config`"
+ },
+ {
+  "release": "3.0.0",
+  "score": 0.917,
+  "lid": "s00371",
+  "old": "docs/Manpage.md # COMMANDS > `home` [`formula`|`cask`]",
+  "new": "docs/Manpage.md # COMMANDS > `home`, `homepage` [`--formula`] [`--cask`] [`formula`|`cask` ...]"
+ },
+ {
+  "release": "3.0.0",
+  "score": 0.917,
+  "lid": "s00379",
+  "old": "docs/Manpage.md # COMMANDS > `missing` [`options`] [`formula`]",
+  "new": "docs/Manpage.md # COMMANDS > `missing` [`--hide`*`=`] [*`formula` ...]"
+ },
+ {
+  "release": "3.0.0",
+  "score": 0.917,
+  "lid": "s00382",
+  "old": "docs/Manpage.md # COMMANDS > `pin` `formula`",
+  "new": "docs/Manpage.md # COMMANDS > `pin` `installed_formula` [...]"
+ },
+ {
+  "release": "3.0.0",
+  "score": 0.917,
+  "lid": "s00398",
+  "old": "docs/Manpage.md # COMMANDS > `unpin` `formula`",
+  "new": "docs/Manpage.md # COMMANDS > `unpin` `installed_formula` [...]"
+ },
+ {
+  "release": "3.0.0",
+  "score": 0.917,
+  "lid": "s00319",
+  "old": "docs/Manpage.md # DEVELOPER COMMANDS > `bottle` [`options`] `formula`",
+  "new": "docs/Manpage.md # DEVELOPER COMMANDS > `bottle` [`options`] `installed_formula`|`file` [...]"
+ },
+ {
+  "release": "3.0.0",
+  "score": 0.917,
+  "lid": "s00462",
+  "old": "docs/Manpage.md # DEVELOPER COMMANDS > `bump` [`options`] [`formula`]",
+  "new": "docs/Manpage.md # DEVELOPER COMMANDS > `bump` [`--limit`*`=`] [*`formula` ...]"
+ },
+ {
+  "release": "3.0.0",
+  "score": 0.911,
+  "lid": "s00332",
+  "old": "docs/Manpage.md # DEVELOPER COMMANDS > `ruby` (`-e` `text`|`file`)",
+  "new": "docs/Manpage.md # DEVELOPER COMMANDS > `ruby` [`options`] (`-e` `text`|`file`)"
+ },
+ {
+  "release": "3.0.0",
+  "score": 0.907,
+  "lid": "s00402",
+  "old": "docs/Manpage.md # COMMANDS > `upgrade` [`options`] [`formula`|`cask`]",
+  "new": "docs/Manpage.md # COMMANDS > `upgrade` [`options`] [`outdated_formula`|`outdated_cask` ...]"
+ },
+ {
+  "release": "3.0.0",
+  "score": 0.904,
+  "lid": "s00466",
+  "old": "docs/Manpage.md # DEVELOPER COMMANDS > `update-license-data` [`options`]",
+  "new": "docs/Manpage.md # DEVELOPER COMMANDS > `update-license-data` [`--fail-if-not-changed`]"
+ },
+ {
+  "release": "3.0.0",
+  "score": 0.899,
+  "lid": "s00386",
+  "old": "docs/Manpage.md # COMMANDS > `search` [`options`] [`text`|`/`*`text`*`/`]",
+  "new": "docs/Manpage.md # COMMANDS > `search`, `-S` [`options`] [`text`|`/`*`regex`*`/` ...]"
+ },
+ {
+  "release": "3.0.0",
+  "score": 0.896,
+  "lid": "s00376",
+  "old": "docs/Manpage.md # COMMANDS > `list`, `ls` [`options`] [`formula`|`cask`]",
+  "new": "docs/Manpage.md # COMMANDS > `list`, `ls` [`options`] [`installed_formula`|`installed_cask` ...]"
+ },
+ {
+  "release": "3.0.0",
+  "score": 0.896,
+  "lid": "s00334",
+  "old": "docs/Manpage.md # DEVELOPER COMMANDS > `test` [`options`] `formula`",
+  "new": "docs/Manpage.md # DEVELOPER COMMANDS > `test` [`options`] `installed_formula` [...]"
+ },
+ {
+  "release": "3.0.0",
+  "score": 0.893,
+  "lid": "s00384",
+  "old": "docs/Manpage.md # COMMANDS > `readall` [`options`] [`tap`]",
+  "new": "docs/Manpage.md # COMMANDS > `readall` [`--aliases`] [`--syntax`] [`tap` ...]"
+ },
+ {
+  "release": "3.0.0",
+  "score": 0.893,
+  "lid": "s00436",
+  "old": "docs/Manpage.md # DEVELOPER COMMANDS > `bump-revision` [`options`] `formula` [`formula` ...]",
+  "new": "docs/Manpage.md # DEVELOPER COMMANDS > `bump-revision` [`--dry-run`] [`--message`*`=`] *`formula` [...]"
+ },
+ {
+  "release": "3.0.0",
+  "score": 0.882,
+  "lid": "s00488",
+  "old": "docs/Manpage.md # DEVELOPER COMMANDS > `unbottled` [`formula`]",
+  "new": "docs/Manpage.md # DEVELOPER COMMANDS > `unbottled` [`options`] [`formula` ...]"
+ },
+ {
+  "release": "3.0.0",
+  "score": 0.875,
+  "lid": "s00378",
+  "old": "docs/Manpage.md # COMMANDS > `migrate` [`options`] `formula`",
+  "new": "docs/Manpage.md # COMMANDS > `migrate` [`--force`] `installed_formula` [...]"
+ },
+ {
+  "release": "3.0.0",
+  "score": 0.875,
+  "lid": "s00406",
+  "old": "docs/Manpage.md # COMMANDS > `--env` [`options`] [`formula`]",
+  "new": "docs/Manpage.md # COMMANDS > `--env`, `environment` [`--shell`*`=`] [*`--plain`] [`formula` ...]"
+ },
+ {
+  "release": "3.0.0",
+  "score": 0.875,
+  "lid": "s00362",
+  "old": "docs/Manpage.md # DEVELOPER COMMANDS > `command` `cmd`",
+  "new": "docs/Manpage.md # DEVELOPER COMMANDS > `command` `command` [...]"
+ },
+ {
+  "release": "3.0.0",
+  "score": 0.872,
+  "lid": "s00387",
+  "old": "docs/Manpage.md # DEVELOPER COMMANDS > `sh` [`options`] [`file`]",
+  "new": "docs/Manpage.md # DEVELOPER COMMANDS > `sh` [`--env`*`=`] [*`--cmd`*`=`] [*`file`]"
+ },
+ {
+  "release": "3.0.0",
+  "score": 0.871,
+  "lid": "s00323",
+  "old": "docs/Manpage.md # DEVELOPER COMMANDS > `extract` [`options`] `formula` `tap`",
+  "new": "docs/Manpage.md # DEVELOPER COMMANDS > `extract` [`--version`*`=`] [*`--force`] `formula` `tap`"
+ },
+ {
+  "release": "3.0.0",
+  "score": 0.862,
+  "lid": "s00329",
+  "old": "docs/Manpage.md # DEVELOPER COMMANDS > `prof` [`command`]",
+  "new": "docs/Manpage.md # DEVELOPER COMMANDS > `prof` [`--stackprof`] [`command` ...]"
+ },
+ {
+  "release": "3.0.0",
+  "score": 0.85,
+  "lid": "s00396",
+  "old": "docs/Manpage.md # COMMANDS > `unlink` [`options`] `formula`",
+  "new": "docs/Manpage.md # COMMANDS > `unlink` [`--dry-run`] `installed_formula` [...]"
+ },
+ {
+  "release": "3.0.0",
+  "score": 0.85,
+  "lid": "s00325",
+  "old": "docs/Manpage.md # DEVELOPER COMMANDS > `irb` [`options`]",
+  "new": "docs/Manpage.md # DEVELOPER COMMANDS > `irb` [`--examples`] [`--pry`]"
+ },
+ {
+  "release": "3.0.0",
+  "score": 0.848,
+  "lid": "s00465",
+  "old": "docs/Manpage.md # DEVELOPER COMMANDS > `typecheck`",
+  "new": "docs/Manpage.md # DEVELOPER COMMANDS > `typecheck`, `tc` [`options`]"
+ },
+ {
+  "release": "3.0.0",
+  "score": 0.839,
+  "lid": "s00408",
+  "old": "docs/Manpage.md # COMMANDS > `--repository`, `--repo` [`user`*`/`*`repo`]",
+  "new": "docs/Manpage.md # COMMANDS > `--repository`, `--repo` [`tap` ...]"
+ },
+ {
+  "release": "3.0.0",
+  "score": 0.833,
+  "lid": "s00481",
+  "old": "docs/Manpage.md # COMMANDS > `autoremove` [`options`]",
+  "new": "docs/Manpage.md # COMMANDS > `autoremove` [`--dry-run`]"
+ },
+ {
+  "release": "3.0.0",
+  "score": 0.821,
+  "lid": "s00363",
+  "old": "docs/Manpage.md # COMMANDS > `commands` [`options`]",
+  "new": "docs/Manpage.md # COMMANDS > `commands` [`--quiet`] [`--include-aliases`]"
+ },
+ {
+  "release": "3.0.0",
+  "score": 0.815,
+  "lid": "s00407",
+  "old": "docs/Manpage.md # COMMANDS > `--prefix` [`formula`]",
+  "new": "docs/Manpage.md # COMMANDS > `--prefix` [`--unbrewed`] [`--installed`] [`formula` ...]"
+ },
+ {
+  "release": "3.0.0",
+  "score": 0.788,
+  "lid": "s00368",
+  "old": "docs/Manpage.md # COMMANDS > `doctor` [`options`]",
+  "new": "docs/Manpage.md # COMMANDS > `doctor`, `dr` [`--list-checks`] [`--audit-debug`] [`diagnostic_check` ...]"
+ },
+ {
+  "release": "3.0.0",
+  "score": 0.721,
+  "lid": "s00327",
+  "old": "docs/Manpage.md # DEVELOPER COMMANDS > `man` [`options`]",
+  "new": "docs/Manpage.md # DEVELOPER COMMANDS > `man` [`--fail-if-changed`]"
+ },
+ {
+  "release": "3.0.0",
+  "score": 0.5,
+  "lid": "s00399",
+  "old": "docs/Manpage.md # COMMANDS > `untap` `tap`",
+  "new": "docs/Manpage.md # COMMANDS > `untap` [`--force`] `tap` [...]"
+ },
+ {
+  "release": "3.1.0",
+  "score": 0.88,
+  "lid": "s00327",
+  "old": "docs/Manpage.md # DEVELOPER COMMANDS > `man` [`--fail-if-changed`]",
+  "new": "docs/Manpage.md # DEVELOPER COMMANDS > `man` [`--fail-if-not-changed`]"
+ },
+ {
+  "release": "3.1.0",
+  "score": 0.608,
+  "lid": "s00462",
+  "old": "docs/Manpage.md # DEVELOPER COMMANDS > `bump` [`--limit`*`=`] [*`formula` ...]",
+  "new": "docs/Manpage.md # DEVELOPER COMMANDS > `bump` [`options`] [`formula`|`cask` ...]"
+ },
+ {
+  "release": "3.2.0",
+  "score": 0.992,
+  "lid": "s00514",
+  "old": "docs/Maintainer-Guidelines.md # Maintainer Guidelines > Quick checklist > Merging, rebasing, cherry-picking > How to merge without bottles",
+  "new": "docs/Homebrew-homebrew-core-Maintainer-Guide.md # Homebrew/homebrew-core Maintainer Guide > Merging, rebasing, cherry-picking > How to merge without bottles"
+ },
+ {
+  "release": "3.2.0",
+  "score": 0.975,
+  "lid": "s00503",
+  "old": "docs/Brew-Livecheck.md # `brew livecheck` > Example `livecheck` blocks > `Git` `strategy` block",
+  "new": "docs/Brew-Livecheck.md # `brew livecheck` > Example `livecheck` blocks > `strategy` blocks > `Git` `strategy` block"
+ },
+ {
+  "release": "3.2.0",
+  "score": 0.89,
+  "lid": "s00180",
+  "old": "docs/Maintainer-Guidelines.md # Maintainer Guidelines > Quick checklist > Naming",
+  "new": "docs/Homebrew-homebrew-core-Maintainer-Guide.md # Homebrew/homebrew-core Maintainer Guide > Naming"
+ },
+ {
+  "release": "3.2.0",
+  "score": 0.882,
+  "lid": "s00314",
+  "old": "docs/Maintainer-Guidelines.md # Maintainer Guidelines > Common “gotchas” > Removing formulae",
+  "new": "docs/Homebrew-homebrew-core-Maintainer-Guide.md # Homebrew/homebrew-core Maintainer Guide > Removing formulae"
+ },
+ {
+  "release": "3.2.0",
+  "score": 0.867,
+  "lid": "s00327",
+  "old": "docs/Manpage.md # DEVELOPER COMMANDS > `man` [`--fail-if-not-changed`]",
+  "new": "docs/Manpage.md # DEVELOPER COMMANDS > `generate-man-completions` [`--fail-if-not-changed`]"
+ },
+ {
+  "release": "3.2.0",
+  "score": 0.853,
+  "lid": "s00422",
+  "old": "docs/Homebrew-homebrew-core-Merge-Checklist.md # Homebrew/homebrew-core Merge Checklist > Checklist",
+  "new": "docs/Homebrew-homebrew-core-Maintainer-Guide.md # Homebrew/homebrew-core Maintainer Guide > Detailed merge checklist"
+ },
+ {
+  "release": "3.2.0",
+  "score": 0.84,
+  "lid": "s00179",
+  "old": "docs/Maintainer-Guidelines.md # Maintainer Guidelines > Quick checklist",
+  "new": "docs/Homebrew-homebrew-core-Maintainer-Guide.md # Homebrew/homebrew-core Maintainer Guide > Quick merge checklist"
+ },
+ {
+  "release": "3.2.0",
+  "score": 0.811,
+  "lid": "s00502",
+  "old": "docs/Brew-Livecheck.md # `brew livecheck` > Example `livecheck` blocks > `PageMatch` `strategy` block",
+  "new": "docs/Brew-Livecheck.md # `brew livecheck` > Example `livecheck` blocks > `strategy` blocks > `PageMatch` `strategy` block"
+ },
+ {
+  "release": "3.2.0",
+  "score": 0.759,
+  "lid": "s00181",
+  "old": "docs/Maintainer-Guidelines.md # Maintainer Guidelines > Quick checklist > Merging, rebasing, cherry-picking",
+  "new": "docs/Homebrew-homebrew-core-Maintainer-Guide.md # Homebrew/homebrew-core Maintainer Guide > Merging, rebasing, cherry-picking"
+ },
+ {
+  "release": "3.3.0",
+  "score": 0.972,
+  "lid": "s00463",
+  "old": "docs/Manpage.md # DEVELOPER COMMANDS > `livecheck` [`options`] [`formula`|`cask` ...]",
+  "new": "docs/Manpage.md # DEVELOPER COMMANDS > `livecheck`, `lc` [`options`] [`formula`|`cask` ...]"
+ },
+ {
+  "release": "3.3.0",
+  "score": 0.961,
+  "lid": "s00477",
+  "old": "docs/FAQ.md # FAQ > Why does `brew upgrade <formula>` also upgrade a bunch of other stuff?",
+  "new": "docs/FAQ.md # FAQ > Why does `brew upgrade <formula>` or `brew install <formula>` also upgrade a bunch of other stuff?"
+ },
+ {
+  "release": "3.3.0",
+  "score": 0.854,
+  "lid": "s00069",
+  "old": "docs/FAQ.md # FAQ > My Mac `.app`s don’t find `/usr/local/bin` utilities!",
+  "new": "docs/FAQ.md # FAQ > My Mac `.app`s don’t find Homebrew utilities!"
+ },
+ {
+  "release": "3.3.0",
+  "score": 0.853,
+  "lid": "s00377",
+  "old": "docs/Manpage.md # COMMANDS > `log` [`options`] [`formula`]",
+  "new": "docs/Manpage.md # COMMANDS > `log` [`options`] [`formula`|`cask`]"
+ },
+ {
+  "release": "3.3.0",
+  "score": 0.825,
+  "lid": "s00247",
+  "old": "docs/Tips-N'-Tricks.md # Tips and Tricks > Quickly remove something from `/usr/local`",
+  "new": "docs/Tips-N'-Tricks.md # Tips and Tricks > Quickly remove something from Homebrew's prefix"
+ },
+ {
+  "release": "3.3.0",
+  "score": 0.81,
+  "lid": "s00378",
+  "old": "docs/Manpage.md # COMMANDS > `migrate` [`--force`] `installed_formula` [...]",
+  "new": "docs/Manpage.md # COMMANDS > `migrate` [`--force`] [`--dry-run`] `installed_formula` [...]"
+ },
+ {
+  "release": "3.3.0",
+  "score": 0.803,
+  "lid": "s00322",
+  "old": "docs/Manpage.md # DEVELOPER COMMANDS > `edit` [`--formula`] [`--cask`] [`formula`|`cask` ...]",
+  "new": "docs/Manpage.md # DEVELOPER COMMANDS > `edit` [`options`] [`formula`|`cask` ...]"
+ },
+ {
+  "release": "3.3.0",
+  "score": 0.754,
+  "lid": "s00436",
+  "old": "docs/Manpage.md # DEVELOPER COMMANDS > `bump-revision` [`--dry-run`] [`--message`*`=`] *`formula` [...]",
+  "new": "docs/Manpage.md # DEVELOPER COMMANDS > `bump-revision` [`options`] `formula` [...]"
+ },
+ {
+  "release": "3.4.0",
+  "score": 0.997,
+  "lid": "s00048",
+  "old": "docs/Common-Issues.md # Common Issues > `launchctl` refuses to load launchd plist files",
+  "new": "docs/Common-Issues.md # Common Issues > Running `brew` > `launchctl` refuses to load launchd plist files"
+ },
+ {
+  "release": "3.4.0",
+  "score": 0.991,
+  "lid": "s00049",
+  "old": "docs/Common-Issues.md # Common Issues > `brew upgrade` errors out",
+  "new": "docs/Common-Issues.md # Common Issues > Running `brew` > `brew upgrade` errors out"
+ },
+ {
+  "release": "3.4.0",
+  "score": 0.987,
+  "lid": "s00439",
+  "old": "docs/Adding-Software-to-Homebrew.md # Adding Software to Homebrew > Writing the formula",
+  "new": "docs/Adding-Software-to-Homebrew.md # Adding Software To Homebrew > Formulae > Writing the formula"
+ },
+ {
+  "release": "3.4.0",
+  "score": 0.981,
+  "lid": "s00440",
+  "old": "docs/Adding-Software-to-Homebrew.md # Adding Software to Homebrew > Testing and auditing the formula",
+  "new": "docs/Adding-Software-to-Homebrew.md # Adding Software To Homebrew > Formulae > Testing and auditing the formula"
+ },
+ {
+  "release": "3.4.0",
+  "score": 0.962,
+  "lid": "s00135",
+  "old": "docs/Gems,-Eggs-and-Perl-Modules.md # Gems, Eggs and Perl Modules > Using virtualenv (with system Python)",
+  "new": "docs/Gems,-Eggs-and-Perl-Modules.md # Gems, Eggs and Perl Modules > Python packages (eggs) without sudo using system Python > Using virtualenv (with system Python)"
+ },
+ {
+  "release": "3.4.0",
+  "score": 0.954,
+  "lid": "s00612",
+  "old": "docs/Cask-Cookbook.md # Cask Cookbook > `uninstall` key `login_item:` > Stanza: `url` > When URL and Homepage Hostnames Differ, Add `verified:`",
+  "new": "docs/Cask-Cookbook.md # Cask Cookbook > `uninstall` key `login_item:` > Stanza: `url` > When URL and Homepage Domains Differ, Add `verified:`"
+ },
+ {
+  "release": "3.4.0",
+  "score": 0.936,
+  "lid": "s00535",
+  "old": "docs/FAQ.md # FAQ > The app can’t be opened because it is from an unidentified developer",
+  "new": "docs/FAQ.md # FAQ > Why can’t I open a Mac app from an \"unidentified developer\"?"
+ },
+ {
+  "release": "3.4.0",
+  "score": 0.92,
+  "lid": "s00065",
+  "old": "docs/FAQ.md # FAQ > How can I keep old versions of a formula when upgrading?",
+  "new": "docs/FAQ.md # FAQ > How do I keep old versions of a formula when upgrading?"
+ },
+ {
+  "release": "3.4.0",
+  "score": 0.913,
+  "lid": "s00536",
+  "old": "docs/FAQ.md # FAQ > Why some apps aren’t included in `upgrade`",
+  "new": "docs/FAQ.md # FAQ > Why aren’t some apps included during `brew upgrade`?"
+ },
+ {
+  "release": "3.4.0",
+  "score": 0.875,
+  "lid": "s00137",
+  "old": "docs/Gems,-Eggs-and-Perl-Modules.md # Gems, Eggs and Perl Modules > Rubygems without sudo > An alternative",
+  "new": "docs/Gems,-Eggs-and-Perl-Modules.md # Gems, Eggs and Perl Modules > Rubygems without sudo > An alternative gem path"
+ },
+ {
+  "release": "3.4.0",
+  "score": 0.798,
+  "lid": "s00245",
+  "old": "docs/Tips-N'-Tricks.md # Tips and Tricks > Installing previous versions of formulae",
+  "new": "docs/Tips-N'-Tricks.md # Tips and Tricks > Install previous versions of formulae"
+ },
+ {
+  "release": "3.4.0",
+  "score": 0.784,
+  "lid": "s00141",
+  "old": "docs/Homebrew-and-Python.md # Python > Python 3.x",
+  "new": "docs/Homebrew-and-Python.md # Python > Python 3.y"
+ },
+ {
+  "release": "3.4.0",
+  "score": 0.762,
+  "lid": "s00134",
+  "old": "docs/Gems,-Eggs-and-Perl-Modules.md # Gems, Eggs and Perl Modules > Python packages (eggs) without sudo using system’s Python",
+  "new": "docs/Gems,-Eggs-and-Perl-Modules.md # Gems, Eggs and Perl Modules > Python packages (eggs) without sudo using system Python > An alternative package path"
+ },
+ {
+  "release": "3.4.0",
+  "score": 0.74,
+  "lid": "s00250",
+  "old": "docs/Tips-N'-Tricks.md # Tips and Tricks > Pre-downloading a file for a formula",
+  "new": "docs/Tips-N'-Tricks.md # Tips and Tricks > Pre-download a file for a formula"
+ },
+ {
+  "release": "3.4.0",
+  "score": 0.679,
+  "lid": "s00044",
+  "old": "docs/Common-Issues.md # Common Issues > Ruby: `bad interpreter: /usr/bin/ruby^M: no such file or directory`",
+  "new": "docs/Common-Issues.md # Common Issues > Running `brew` > Ruby: `bad interpreter: /usr/bin/ruby^M: no such file or directory`"
+ },
+ {
+  "release": "3.4.0",
+  "score": 0.643,
+  "lid": "s00072",
+  "old": "docs/FAQ.md # FAQ > How do I get a formula from someone else’s branch?",
+  "new": "docs/FAQ.md # FAQ > How do I get a formula from someone else’s pull request?"
+ },
+ {
+  "release": "3.5.0",
+  "score": 0.902,
+  "lid": "s00366",
+  "old": "docs/Manpage.md # COMMANDS > `desc` [`options`] `formula`|`text`|`/`*`regex`*`/` [...]",
+  "new": "docs/Manpage.md # COMMANDS > `desc` [`options`] `formula`|`cask`|`text`|`/`*`regex`*`/` [...]"
+ },
+ {
+  "release": "3.6.0",
+  "score": 0.787,
+  "lid": "s00384",
+  "old": "docs/Manpage.md # COMMANDS > `readall` [`--aliases`] [`--syntax`] [`tap` ...]",
+  "new": "docs/Manpage.md # COMMANDS > `readall` [`options`] [`tap` ...]"
+ },
+ {
+  "release": "4.0.0",
+  "score": 0.999,
+  "lid": "s00292",
+  "old": "docs/Versions.md # Versions > Acceptable versioned formulae",
+  "new": "docs/Versions.md # Formulae Versions > Acceptable versioned formulae"
+ },
+ {
+  "release": "4.0.0",
+  "score": 0.995,
+  "lid": "s00454",
+  "old": "docs/Common-Issues-for-Core-Contributors.md # Common Issues for Core Contributors > Issues > Bottle publishes failed but the commits are correct in the git history",
+  "new": "docs/Common-Issues-for-Core-Contributors.md # Common Issues for Maintainers > Issues > Bottle publishes failed but the commits are correct in the git history"
+ },
+ {
+  "release": "4.0.0",
+  "score": 0.995,
+  "lid": "s00629",
+  "old": "docs/Cask-Cookbook.md # Cask Cookbook > Finding the Simplified Name of the Vendor’s Distribution > Simplified Names of Apps",
+  "new": "docs/Cask-Cookbook.md # Cask Cookbook > Token reference > Finding the Simplified Name of the Vendor’s Distribution > Simplified Names of Apps"
+ },
+ {
+  "release": "4.0.0",
+  "score": 0.995,
+  "lid": "s00623",
+  "old": "docs/Cask-Cookbook.md # Cask Cookbook > `uninstall` key `login_item:` > Stanza: `version` > version methods",
+  "new": "docs/Cask-Cookbook.md # Cask Cookbook > Stanza descriptions > Stanza: `version` > `version` Methods"
+ },
+ {
+  "release": "4.0.0",
+  "score": 0.994,
+  "lid": "s00633",
+  "old": "docs/Cask-Cookbook.md # Cask Cookbook > Converting the Simplified Name To a Token",
+  "new": "docs/Cask-Cookbook.md # Cask Cookbook > Token reference > Converting the Simplified Name To a Token"
+ },
+ {
+  "release": "4.0.0",
+  "score": 0.991,
+  "lid": "s00626",
+  "old": "docs/Cask-Cookbook.md # Cask Cookbook > `uninstall` key `login_item:` > Stanza: `zap` > `zap` Creation",
+  "new": "docs/Cask-Cookbook.md # Cask Cookbook > Stanza descriptions > Stanza: `zap` > `zap` Creation"
+ },
+ {
+  "release": "4.0.0",
+  "score": 0.986,
+  "lid": "s00158",
+  "old": "docs/How-to-Create-and-Maintain-a-Tap.md # How to Create and Maintain a Tap > Naming your formulae to avoid clashes > Installing",
+  "new": "docs/How-to-Create-and-Maintain-a-Tap.md # How to Create and Maintain a Tap > Installing"
+ },
+ {
+  "release": "4.0.0",
+  "score": 0.983,
+  "lid": "s00615",
+  "old": "docs/Cask-Cookbook.md # Cask Cookbook > `uninstall` key `login_item:` > Stanza: `url` > SourceForge/OSDN URLs",
+  "new": "docs/Cask-Cookbook.md # Cask Cookbook > Stanza descriptions > Stanza: `url` > SourceForge/OSDN URLs"
+ },
+ {
+  "release": "4.0.0",
+  "score": 0.977,
+  "lid": "s00637",
+  "old": "docs/Cask-Cookbook.md # Cask Cookbook > Tap Specific Cask Token Examples",
+  "new": "docs/Cask-Cookbook.md # Cask Cookbook > Token reference > Cask Token Examples > Tap-Specific Cask Token Examples"
+ },
+ {
+  "release": "4.0.0",
+  "score": 0.977,
+  "lid": "s00639",
+  "old": "docs/Cask-Cookbook.md # Special Affixes > Token Overlap",
+  "new": "docs/Cask-Cookbook.md # Cask Cookbook > Token reference > Special Affixes > Token Overlap"
+ },
+ {
+  "release": "4.0.0",
+  "score": 0.975,
+  "lid": "s00619",
+  "old": "docs/Cask-Cookbook.md # Cask Cookbook > `uninstall` key `login_item:` > Stanza: `url` > Using a Block to Defer Code Execution > Writing the Block",
+  "new": "docs/Cask-Cookbook.md # Cask Cookbook > Stanza descriptions > Stanza: `url` > Using a Block to Defer Code Execution > Writing the Block"
+ },
+ {
+  "release": "4.0.0",
+  "score": 0.972,
+  "lid": "s00596",
+  "old": "docs/Cask-Cookbook.md # Cask Cookbook > Stanza descriptions > Stanza: `uninstall` > `uninstall` Is Required for Casks That Install a pkg or installer manual",
+  "new": "docs/Cask-Cookbook.md # Cask Cookbook > Stanza descriptions > Stanza: `uninstall` > `uninstall` Is Required for Casks That Install using `pkg` or `installer manual:`"
+ },
+ {
+  "release": "4.0.0",
+  "score": 0.969,
+  "lid": "s00041",
+  "old": "docs/Common-Issues-for-Core-Contributors.md # Common Issues for Core Contributors > Issues > `ld: internal error: atom not found in symbolIndex(_ZN10SQInstance3GetERK11SQObjectPtrRS0) for architecture x86_64`",
+  "new": "docs/Common-Issues-for-Core-Contributors.md # Common Issues for Maintainers > Issues > `ld: internal error: atom not found in symbolIndex(_ZN10SQInstance3GetERK11SQObjectPtrRS0) for architecture x86_64`"
+ },
+ {
+  "release": "4.0.0",
+  "score": 0.959,
+  "lid": "s00419",
+  "old": "docs/Formula-Cookbook.md # Formula Cookbook > MPI",
+  "new": "docs/Formula-Cookbook.md # Formula Cookbook > Troubleshooting for new formulae > MPI"
+ },
+ {
+  "release": "4.0.0",
+  "score": 0.958,
+  "lid": "s00005",
+  "old": "docs/Acceptable-Formulae.md # Acceptable Formulae > We don’t like binary formulae",
+  "new": "docs/Acceptable-Formulae.md # Acceptable Formulae > Requirements for `homebrew/core` > We don’t like binary formulae"
+ },
+ {
+  "release": "4.0.0",
+  "score": 0.954,
+  "lid": "s00701",
+  "old": "docs/Formula-Cookbook.md # Formula Cookbook > Advanced formula tricks > Service files > Socket format",
+  "new": "docs/Formula-Cookbook.md # Formula Cookbook > Advanced formula tricks > Service files > `sockets` format"
+ },
+ {
+  "release": "4.0.0",
+  "score": 0.95,
+  "lid": "s00607",
+  "old": "docs/Cask-Cookbook.md # Cask Cookbook > `uninstall` key `login_item:` > `uninstall` Key `delete:`",
+  "new": "docs/Cask-Cookbook.md # Cask Cookbook > Stanza descriptions > Stanza: `uninstall` > `uninstall` delete"
+ },
+ {
+  "release": "4.0.0",
+  "score": 0.95,
+  "lid": "s00608",
+  "old": "docs/Cask-Cookbook.md # Cask Cookbook > `uninstall` key `login_item:` > `uninstall` Key `trash:`",
+  "new": "docs/Cask-Cookbook.md # Cask Cookbook > Stanza descriptions > Stanza: `uninstall` > `uninstall` trash"
+ },
+ {
+  "release": "4.0.0",
+  "score": 0.95,
+  "lid": "s00624",
+  "old": "docs/Cask-Cookbook.md # Cask Cookbook > `uninstall` key `login_item:` > Stanza: `zap` > `zap` Stanza Purpose",
+  "new": "docs/Cask-Cookbook.md # Cask Cookbook > Stanza descriptions > Stanza: `zap` > `zap` Purpose"
+ },
+ {
+  "release": "4.0.0",
+  "score": 0.95,
+  "lid": "s00171",
+  "old": "docs/Installation.md # Installation > Alternative Installs > Multiple installations",
+  "new": "docs/Installation.md # Installation > Alternative Installs > Multiple installations (unsupported)"
+ },
+ {
+  "release": "4.0.0",
+  "score": 0.95,
+  "lid": "s00216",
+  "old": "docs/Python-for-Formula-Authors.md # Python for Formula Authors > Applications > Python declarations",
+  "new": "docs/Python-for-Formula-Authors.md # Python for Formula Authors > Applications > Python declarations for applications"
+ },
+ {
+  "release": "4.0.0",
+  "score": 0.945,
+  "lid": "s00222",
+  "old": "docs/Python-for-Formula-Authors.md # Python for Formula Authors > Libraries > Python declarations",
+  "new": "docs/Python-for-Formula-Authors.md # Python for Formula Authors > Libraries > Python declarations for libraries"
+ },
+ {
+  "release": "4.0.0",
+  "score": 0.941,
+  "lid": "s00603",
+  "old": "docs/Cask-Cookbook.md # Cask Cookbook > Stanza descriptions > Stanza: `uninstall` > `uninstall` Key `signal:`",
+  "new": "docs/Cask-Cookbook.md # Cask Cookbook > Stanza descriptions > Stanza: `uninstall` > `uninstall` signal"
+ },
+ {
+  "release": "4.0.0",
+  "score": 0.936,
+  "lid": "s00309",
+  "old": "docs/Shell-Completion.md # Homebrew Shell Completion > Configuring Completions in `zsh`",
+  "new": "docs/Shell-Completion.md # `brew` Shell Completion > Configuring Completions in `zsh`"
+ },
+ {
+  "release": "4.0.0",
+  "score": 0.918,
+  "lid": "s00612",
+  "old": "docs/Cask-Cookbook.md # Cask Cookbook > `uninstall` key `login_item:` > Stanza: `url` > When URL and Homepage Domains Differ, Add `verified:`",
+  "new": "docs/Cask-Cookbook.md # Cask Cookbook > Stanza descriptions > Stanza: `url` > When URL and Homepage Domains Differ, Add `verified:`"
+ },
+ {
+  "release": "4.0.0",
+  "score": 0.917,
+  "lid": "s00668",
+  "old": "docs/Acceptable-Formulae.md # Acceptable Formulae > Supported platforms in `homebrew/core`",
+  "new": "docs/Acceptable-Formulae.md # Acceptable Formulae > Requirements for `homebrew/core` > Supported platforms"
+ },
+ {
+  "release": "4.0.0",
+  "score": 0.917,
+  "lid": "s00294",
+  "old": "docs/Acceptable-Formulae.md # Acceptable Formulae > Versioned formulae in `homebrew/core`",
+  "new": "docs/Acceptable-Formulae.md # Acceptable Formulae > Requirements for `homebrew/core` > Versioned formulae"
+ },
+ {
+  "release": "4.0.0",
+  "score": 0.917,
+  "lid": "s00031",
+  "old": "docs/Brew-Test-Bot-For-Core-Contributors.md # Brew Test Bot For Core Contributors",
+  "new": "docs/Brew-Test-Bot-For-Core-Contributors.md # Brew Test Bot for Maintainers"
+ },
+ {
+  "release": "4.0.0",
+  "score": 0.917,
+  "lid": "s00124",
+  "old": "docs/Formula-Cookbook.md # Formula Cookbook > Troubleshooting for people writing new formulae > Version detection fails",
+  "new": "docs/Formula-Cookbook.md # Formula Cookbook > Troubleshooting for new formulae > Version detection failures"
+ },
+ {
+  "release": "4.0.0",
+  "score": 0.917,
+  "lid": "s00220",
+  "old": "docs/Python-for-Formula-Authors.md # Python for Formula Authors > Bindings > Dependencies",
+  "new": "docs/Python-for-Formula-Authors.md # Python for Formula Authors > Bindings > Dependencies for bindings"
+ },
+ {
+  "release": "4.0.0",
+  "score": 0.917,
+  "lid": "s00223",
+  "old": "docs/Python-for-Formula-Authors.md # Python for Formula Authors > Libraries > Installing",
+  "new": "docs/Python-for-Formula-Authors.md # Python for Formula Authors > Libraries > Installing libraries"
+ },
+ {
+  "release": "4.0.0",
+  "score": 0.917,
+  "lid": "s00224",
+  "old": "docs/Python-for-Formula-Authors.md # Python for Formula Authors > Libraries > Dependencies",
+  "new": "docs/Python-for-Formula-Authors.md # Python for Formula Authors > Libraries > Dependencies for libraries"
+ },
+ {
+  "release": "4.0.0",
+  "score": 0.917,
+  "lid": "s00307",
+  "old": "docs/Shell-Completion.md # Homebrew Shell Completion",
+  "new": "docs/Shell-Completion.md # `brew` Shell Completion"
+ },
+ {
+  "release": "4.0.0",
+  "score": 0.912,
+  "lid": "s00600",
+  "old": "docs/Cask-Cookbook.md # Cask Cookbook > Stanza descriptions > Stanza: `uninstall` > List Files Associated With a pkg Id",
+  "new": "docs/Cask-Cookbook.md # Cask Cookbook > Stanza descriptions > Stanza: `uninstall` > List Files Associated With a Package ID"
+ },
+ {
+  "release": "4.0.0",
+  "score": 0.91,
+  "lid": "s00353",
+  "old": "docs/How-to-Create-and-Maintain-a-Tap.md # How to Create and Maintain a Tap > Naming your formulae to avoid clashes",
+  "new": "docs/How-to-Create-and-Maintain-a-Tap.md # How to Create and Maintain a Tap > Creating a tap > Naming your formulae to avoid clashes"
+ },
+ {
+  "release": "4.0.0",
+  "score": 0.908,
+  "lid": "s00609",
+  "old": "docs/Cask-Cookbook.md # Cask Cookbook > `uninstall` key `login_item:` > Working With a pkg File Manually",
+  "new": "docs/Cask-Cookbook.md # Cask Cookbook > Stanza descriptions > Stanza: `uninstall` > Working With a `.pkg` File Manually"
+ },
+ {
+  "release": "4.0.0",
+  "score": 0.907,
+  "lid": "s00591",
+  "old": "docs/Cask-Cookbook.md # Cask Cookbook > Stanza descriptions > Stanza: `sha256` > Calculating the SHA256",
+  "new": "docs/Cask-Cookbook.md # Cask Cookbook > Stanza descriptions > Stanza: `sha256` > Calculating the SHA-256"
+ },
+ {
+  "release": "4.0.0",
+  "score": 0.905,
+  "lid": "s00291",
+  "old": "docs/Versions.md # Versions",
+  "new": "docs/Versions.md # Formulae Versions"
+ },
+ {
+  "release": "4.0.0",
+  "score": 0.903,
+  "lid": "s00420",
+  "old": "docs/Formula-Cookbook.md # Formula Cookbook > Linear algebra libraries",
+  "new": "docs/Formula-Cookbook.md # Formula Cookbook > Troubleshooting for new formulae > Linear algebra libraries"
+ },
+ {
+  "release": "4.0.0",
+  "score": 0.896,
+  "lid": "s00217",
+  "old": "docs/Python-for-Formula-Authors.md # Python for Formula Authors > Applications > Installing",
+  "new": "docs/Python-for-Formula-Authors.md # Python for Formula Authors > Applications > Installing applications"
+ },
+ {
+  "release": "4.0.0",
+  "score": 0.893,
+  "lid": "s00576",
+  "old": "docs/Cask-Cookbook.md # Cask Cookbook > Stanza descriptions > Stanza: `depends_on` > All depends_on Keys",
+  "new": "docs/Cask-Cookbook.md # Cask Cookbook > Stanza descriptions > Stanza: `depends_on` > `depends_on` Parameters"
+ },
+ {
+  "release": "4.0.0",
+  "score": 0.867,
+  "lid": "s00613",
+  "old": "docs/Cask-Cookbook.md # Cask Cookbook > `uninstall` key `login_item:` > Stanza: `url` > Difficulty Finding a URL",
+  "new": "docs/Cask-Cookbook.md # Cask Cookbook > Stanza descriptions > Stanza: `url` > Difficulty Finding a URL"
+ },
+ {
+  "release": "4.0.0",
+  "score": 0.839,
+  "lid": "s00125",
+  "old": "docs/Formula-Cookbook.md # Formula Cookbook > Troubleshooting for people writing new formulae > Bad makefiles",
+  "new": "docs/Formula-Cookbook.md # Formula Cookbook > Troubleshooting for new formulae > Bad makefiles"
+ },
+ {
+  "release": "4.0.0",
+  "score": 0.833,
+  "lid": "s00347",
+  "old": "docs/Homebrew-on-Linux.md # Homebrew on Linux > Requirements > ARM",
+  "new": "docs/Homebrew-on-Linux.md # Homebrew on Linux > Requirements > ARM (unsupported)"
+ },
+ {
+  "release": "4.0.0",
+  "score": 0.815,
+  "lid": "s00611",
+  "old": "docs/Cask-Cookbook.md # Cask Cookbook > `uninstall` key `login_item:` > Stanza: `url` > Additional HTTP/S URL Parameters",
+  "new": "docs/Cask-Cookbook.md # Cask Cookbook > Stanza descriptions > Stanza: `url` > Additional `url` Parameters"
+ },
+ {
+  "release": "4.0.0",
+  "score": 0.803,
+  "lid": "s00077",
+  "old": "docs/FAQ.md # FAQ > Can I edit formulae myself?",
+  "new": "docs/FAQ.md # FAQ (Frequently Asked Questions) > Can I edit formulae myself?"
+ },
+ {
+  "release": "4.0.0",
+  "score": 0.794,
+  "lid": "s00561",
+  "old": "docs/Cask-Cookbook.md # Cask Cookbook > Stanza descriptions > Stanza: `appcast` > Parameters",
+  "new": "docs/Cask-Cookbook.md # Cask Cookbook > Stanza descriptions > Stanza: `appcast` > `appcast` Parameters"
+ },
+ {
+  "release": "4.0.0",
+  "score": 0.791,
+  "lid": "s00604",
+  "old": "docs/Cask-Cookbook.md # Cask Cookbook > `uninstall` key `login_item:`",
+  "new": "docs/Cask-Cookbook.md # Cask Cookbook > Stanza descriptions > Stanza: `uninstall` > `uninstall` login_item"
+ },
+ {
+  "release": "4.0.0",
+  "score": 0.78,
+  "lid": "s00700",
+  "old": "docs/Formula-Cookbook.md # Formula Cookbook > Advanced formula tricks > Service files > KeepAlive options",
+  "new": "docs/Formula-Cookbook.md # Formula Cookbook > Advanced formula tricks > Service files > `keep_alive` options"
+ },
+ {
+  "release": "4.0.0",
+  "score": 0.772,
+  "lid": "s00170",
+  "old": "docs/Installation.md # Installation > Alternative Installs > Untar anywhere",
+  "new": "docs/Installation.md # Installation > Alternative Installs > Untar anywhere (unsupported)"
+ },
+ {
+  "release": "4.0.0",
+  "score": 0.764,
+  "lid": "s00599",
+  "old": "docs/Cask-Cookbook.md # Cask Cookbook > Stanza descriptions > Stanza: `uninstall` > `uninstall` Key `pkgutil:`",
+  "new": "docs/Cask-Cookbook.md # Cask Cookbook > Stanza descriptions > Stanza: `uninstall` > `uninstall` pkgutil"
+ },
+ {
+  "release": "4.0.0",
+  "score": 0.75,
+  "lid": "s00293",
+  "old": "docs/Acceptable-Formulae.md # Acceptable Formulae > Dupes in `homebrew/core`",
+  "new": "docs/Acceptable-Formulae.md # Acceptable Formulae > Requirements for `homebrew/core` > Duplicates of system packages"
+ },
+ {
+  "release": "4.0.0",
+  "score": 0.75,
+  "lid": "s00451",
+  "old": "docs/vale-styles/Homebrew/README.md # README",
+  "new": "docs/vale-styles/Homebrew/README.md # Vale Styles"
+ },
+ {
+  "release": "4.0.0",
+  "score": 0.721,
+  "lid": "s00625",
+  "old": "docs/Cask-Cookbook.md # Cask Cookbook > `uninstall` key `login_item:` > Stanza: `zap` > `zap` Stanza Syntax",
+  "new": "docs/Cask-Cookbook.md # Cask Cookbook > Stanza descriptions > Stanza: `zap` > `zap` Syntax"
+ },
+ {
+  "release": "4.0.0",
+  "score": 0.7,
+  "lid": "s00602",
+  "old": "docs/Cask-Cookbook.md # Cask Cookbook > Stanza descriptions > Stanza: `uninstall` > `uninstall` Key `quit:`",
+  "new": "docs/Cask-Cookbook.md # Cask Cookbook > Stanza descriptions > Stanza: `uninstall` > `uninstall` quit"
+ },
+ {
+  "release": "4.0.0",
+  "score": 0.692,
+  "lid": "s00605",
+  "old": "docs/Cask-Cookbook.md # Cask Cookbook > `uninstall` key `login_item:` > `uninstall` Key `kext:`",
+  "new": "docs/Cask-Cookbook.md # Cask Cookbook > Stanza descriptions > Stanza: `uninstall` > `uninstall` kext"
+ },
+ {
+  "release": "4.0.0",
+  "score": 0.692,
+  "lid": "s00622",
+  "old": "docs/Cask-Cookbook.md # Cask Cookbook > `uninstall` key `login_item:` > Stanza: `version` > version :latest",
+  "new": "docs/Cask-Cookbook.md # Cask Cookbook > Stanza descriptions > Stanza: `version` > `version :latest`"
+ },
+ {
+  "release": "4.0.0",
+  "score": 0.667,
+  "lid": "s00410",
+  "old": "docs/Manpage.md # DEVELOPER COMMANDS > `vendor-gems` [*`--update`*`=`]",
+  "new": "docs/Manpage.md # DEVELOPER COMMANDS > `vendor-gems` [`--update=`] [`--no-commit`]"
+ },
+ {
+  "release": "4.0.0",
+  "score": 0.652,
+  "lid": "s00601",
+  "old": "docs/Cask-Cookbook.md # Cask Cookbook > Stanza descriptions > Stanza: `uninstall` > `uninstall` Key `launchctl:`",
+  "new": "docs/Cask-Cookbook.md # Cask Cookbook > Stanza descriptions > Stanza: `uninstall` > `uninstall` launchctl"
+ },
+ {
+  "release": "4.0.0",
+  "score": 0.644,
+  "lid": "s00606",
+  "old": "docs/Cask-Cookbook.md # Cask Cookbook > `uninstall` key `login_item:` > `uninstall` Key `script:`",
+  "new": "docs/Cask-Cookbook.md # Cask Cookbook > Stanza descriptions > Stanza: `uninstall` > `uninstall` script"
+ },
+ {
+  "release": "4.0.0",
+  "score": 0.633,
+  "lid": "s00218",
+  "old": "docs/Python-for-Formula-Authors.md # Python for Formula Authors > Applications > Example",
+  "new": "docs/Python-for-Formula-Authors.md # Python for Formula Authors > Applications > Example formula"
+ },
+ {
+  "release": "4.0.0",
+  "score": 0.506,
+  "lid": "s00348",
+  "old": "docs/Homebrew-on-Linux.md # Homebrew on Linux > Requirements > 32-bit x86",
+  "new": "docs/Homebrew-on-Linux.md # Homebrew on Linux > Requirements > 32-bit x86 (incompatible)"
+ },
+ {
+  "release": "4.1.0",
+  "score": 0.932,
+  "lid": "s00401",
+  "old": "docs/Manpage.md # COMMANDS > `update-reset` [`repository` ...]",
+  "new": "docs/Manpage.md # COMMANDS > `update-reset` [`path-to-tap-repository` ...]"
+ },
+ {
+  "release": "4.1.0",
+  "score": 0.843,
+  "lid": "s00017",
+  "old": "docs/Analytics.md # Anonymous Aggregate User Behaviour Analytics > Opting out",
+  "new": "docs/Analytics.md # Anonymous Analytics > Opting out"
+ },
+ {
+  "release": "4.1.0",
+  "score": 0.787,
+  "lid": "s00378",
+  "old": "docs/Manpage.md # COMMANDS > `migrate` [`--force`] [`--dry-run`] `installed_formula` [...]",
+  "new": "docs/Manpage.md # COMMANDS > `migrate` [`options`] `installed_formula`|`installed_cask` [...]"
+ },
+ {
+  "release": "4.1.0",
+  "score": 0.783,
+  "lid": "s00011",
+  "old": "docs/Analytics.md # Anonymous Aggregate User Behaviour Analytics",
+  "new": "docs/Analytics.md # Anonymous Analytics"
+ },
+ {
+  "release": "4.1.0",
+  "score": 0.739,
+  "lid": "s00012",
+  "old": "docs/Analytics.md # Anonymous Aggregate User Behaviour Analytics > Why?",
+  "new": "docs/Analytics.md # Anonymous Analytics > Why?"
+ },
+ {
+  "release": "4.1.0",
+  "score": 0.738,
+  "lid": "s00388",
+  "old": "docs/Manpage.md # COMMANDS > `shellenv`",
+  "new": "docs/Manpage.md # COMMANDS > `shellenv [bash|csh|fish|pwsh|sh|tcsh|zsh]`"
+ },
+ {
+  "release": "4.1.0",
+  "score": 0.725,
+  "lid": "s00708",
+  "old": "docs/Manpage.md # DEVELOPER COMMANDS > `contributions` `email|name` [*`--repositories`*`=`]",
+  "new": "docs/Manpage.md # DEVELOPER COMMANDS > `contributions` [--user=`email|username`] [`--repositories`*`=`] [*`--csv`]"
+ },
+ {
+  "release": "4.1.0",
+  "score": 0.682,
+  "lid": "s00015",
+  "old": "docs/Analytics.md # Anonymous Aggregate User Behaviour Analytics > Who?",
+  "new": "docs/Analytics.md # Anonymous Analytics > Who?"
+ },
+ {
+  "release": "4.1.0",
+  "score": 0.632,
+  "lid": "s00014",
+  "old": "docs/Analytics.md # Anonymous Aggregate User Behaviour Analytics > When/Where?",
+  "new": "docs/Analytics.md # Anonymous Analytics > When/Where?"
+ },
+ {
+  "release": "4.1.0",
+  "score": 0.5,
+  "lid": "s00306",
+  "old": "docs/Analytics.md # Anonymous Aggregate User Behaviour Analytics > How Long?",
+  "new": "docs/Analytics.md # Anonymous Analytics > How Long?"
+ },
+ {
+  "release": "4.2.0",
+  "score": 0.977,
+  "lid": "s00152",
+  "old": "docs/How-To-Open-a-Homebrew-Pull-Request.md # How to Open a Homebrew Pull Request > Set up your own fork of the Homebrew repository > Core `brew` code related pull request",
+  "new": "docs/How-To-Open-a-Homebrew-Pull-Request.md # How to Open a Homebrew Pull Request > Set up your own fork of the Homebrew repository > Core `brew` code pull request"
+ },
+ {
+  "release": "4.2.0",
+  "score": 0.943,
+  "lid": "s00322",
+  "old": "docs/Manpage.md # DEVELOPER COMMANDS > `edit` [`options`] [`formula`|`cask` ...]",
+  "new": "docs/Manpage.md # DEVELOPER COMMANDS > `edit` [`options`] [`formula`|`cask`|`tap` ...]"
+ },
+ {
+  "release": "4.2.0",
+  "score": 0.871,
+  "lid": "s00539",
+  "old": "docs/Installation.md # Installation > Git Remote Mirroring",
+  "new": "docs/Installation.md # Installation > Advanced Configuration > Git Remote Mirroring"
+ },
+ {
+  "release": "4.2.0",
+  "score": 0.867,
+  "lid": "s00717",
+  "old": "docs/Installation.md # Installation > Default Tap Cloning",
+  "new": "docs/Installation.md # Installation > Advanced Configuration > Default Tap Cloning"
+ },
+ {
+  "release": "4.2.0",
+  "score": 0.725,
+  "lid": "s00115",
+  "old": "docs/Formula-Cookbook.md # Formula Cookbook > Advanced formula tricks > Specifying the download strategy explicitly",
+  "new": "docs/Formula-Cookbook.md # Formula Cookbook > Advanced formula tricks > URL download strategies"
+ },
+ {
+  "release": "4.2.0",
+  "score": 0.654,
+  "lid": "s00656",
+  "old": "docs/Manpage.md # DEVELOPER COMMANDS > `install-bundler-gems` [`--groups=`]",
+  "new": "docs/Manpage.md # DEVELOPER COMMANDS > `install-bundler-gems` [`--groups=`] [`--add-groups=`]"
+ },
+ {
+  "release": "4.3.0",
+  "score": 0.997,
+  "lid": "s00385",
+  "old": "docs/Manpage.md # COMMANDS > `reinstall` [`options`] `formula`|`cask` [...]",
+  "new": "docs/Manpage.md # brew(1) -- The Missing Package Manager for macOS (or Linux) > COMMANDS > `reinstall` [`options`] `formula`|`cask` [...]"
+ },
+ {
+  "release": "4.3.0",
+  "score": 0.994,
+  "lid": "s00460",
+  "old": "docs/Manpage.md # GLOBAL CASK OPTIONS",
+  "new": "docs/Manpage.md # brew(1) -- The Missing Package Manager for macOS (or Linux) > GLOBAL CASK OPTIONS"
+ },
+ {
+  "release": "4.3.0",
+  "score": 0.987,
+  "lid": "s00483",
+  "old": "docs/Manpage.md # DEVELOPER COMMANDS > `bump-cask-pr` [`options`] `cask`",
+  "new": "docs/Manpage.md # brew(1) -- The Missing Package Manager for macOS (or Linux) > DEVELOPER COMMANDS > `bump-cask-pr` [`options`] `cask`"
+ },
+ {
+  "release": "4.3.0",
+  "score": 0.985,
+  "lid": "s00320",
+  "old": "docs/Manpage.md # DEVELOPER COMMANDS > `bump-formula-pr` [`options`] [`formula`]",
+  "new": "docs/Manpage.md # brew(1) -- The Missing Package Manager for macOS (or Linux) > DEVELOPER COMMANDS > `bump-formula-pr` [`options`] [`formula`]"
+ },
+ {
+  "release": "4.3.0",
+  "score": 0.984,
+  "lid": "s00708",
+  "old": "docs/Manpage.md # DEVELOPER COMMANDS > `contributions` [--user=`email|username`] [`--repositories`*`=`] [*`--csv`]",
+  "new": "docs/Manpage.md # brew(1) -- The Missing Package Manager for macOS (or Linux) > DEVELOPER COMMANDS > `contributions` [--user=`email|username`] [`--repositories`*`=`] [*`--csv`]"
+ },
+ {
+  "release": "4.3.0",
+  "score": 0.984,
+  "lid": "s00413",
+  "old": "docs/Manpage.md # OFFICIAL EXTERNAL COMMANDS > `services` [`subcommand`]",
+  "new": "docs/Manpage.md # brew(1) -- The Missing Package Manager for macOS (or Linux) > OFFICIAL EXTERNAL COMMANDS > `services` [`subcommand`]"
+ },
+ {
+  "release": "4.3.0",
+  "score": 0.983,
+  "lid": "s00411",
+  "old": "docs/Manpage.md # OFFICIAL EXTERNAL COMMANDS > `bundle` [`subcommand`]",
+  "new": "docs/Manpage.md # brew(1) -- The Missing Package Manager for macOS (or Linux) > OFFICIAL EXTERNAL COMMANDS > `bundle` [`subcommand`]"
+ },
+ {
+  "release": "4.3.0",
+  "score": 0.983,
+  "lid": "s00667",
+  "old": "docs/Manpage.md # COMMANDS > `developer` [`subcommand`]",
+  "new": "docs/Manpage.md # brew(1) -- The Missing Package Manager for macOS (or Linux) > COMMANDS > `developer` [`subcommand`]"
+ },
+ {
+  "release": "4.3.0",
+  "score": 0.981,
+  "lid": "s00365",
+  "old": "docs/Manpage.md # COMMANDS > `deps` [`options`] [`formula`|`cask` ...]",
+  "new": "docs/Manpage.md # brew(1) -- The Missing Package Manager for macOS (or Linux) > COMMANDS > `deps` [`options`] [`formula`|`cask` ...]"
+ },
+ {
+  "release": "4.3.0",
+  "score": 0.98,
+  "lid": "s00516",
+  "old": "docs/Manpage.md # COMMANDS > `completions` [`subcommand`]",
+  "new": "docs/Manpage.md # brew(1) -- The Missing Package Manager for macOS (or Linux) > COMMANDS > `completions` [`subcommand`]"
+ },
+ {
+  "release": "4.3.0",
+  "score": 0.977,
+  "lid": "s00359",
+  "old": "docs/Manpage.md # COMMANDS > `analytics` [`subcommand`]",
+  "new": "docs/Manpage.md # brew(1) -- The Missing Package Manager for macOS (or Linux) > COMMANDS > `analytics` [`subcommand`]"
+ },
+ {
+  "release": "4.3.0",
+  "score": 0.97,
+  "lid": "s00448",
+  "old": "docs/Manpage.md # DEVELOPER COMMANDS > `pr-pull` [`options`] `pull_request` [...]",
+  "new": "docs/Manpage.md # brew(1) -- The Missing Package Manager for macOS (or Linux) > DEVELOPER COMMANDS > `pr-pull` [`options`] `pull_request` [...]"
+ },
+ {
+  "release": "4.3.0",
+  "score": 0.968,
+  "lid": "s00463",
+  "old": "docs/Manpage.md # DEVELOPER COMMANDS > `livecheck`, `lc` [`options`] [`formula`|`cask` ...]",
+  "new": "docs/Manpage.md # brew(1) -- The Missing Package Manager for macOS (or Linux) > DEVELOPER COMMANDS > `livecheck`, `lc` [`options`] [`formula`|`cask` ...]"
+ },
+ {
+  "release": "4.3.0",
+  "score": 0.966,
+  "lid": "s00376",
+  "old": "docs/Manpage.md # COMMANDS > `list`, `ls` [`options`] [`installed_formula`|`installed_cask` ...]",
+  "new": "docs/Manpage.md # brew(1) -- The Missing Package Manager for macOS (or Linux) > COMMANDS > `list`, `ls` [`options`] [`installed_formula`|`installed_cask` ...]"
+ },
+ {
+  "release": "4.3.0",
+  "score": 0.962,
+  "lid": "s00452",
+  "old": "docs/Manpage.md # OFFICIAL EXTERNAL COMMANDS > `test-bot` [`options`] [`formula`]",
+  "new": "docs/Manpage.md # brew(1) -- The Missing Package Manager for macOS (or Linux) > OFFICIAL EXTERNAL COMMANDS > `test-bot` [`options`] [`formula`]"
+ },
+ {
+  "release": "4.3.0",
+  "score": 0.96,
+  "lid": "s00467",
+  "old": "docs/Manpage.md # DEVELOPER COMMANDS > `update-python-resources` [`options`] `formula` [...]",
+  "new": "docs/Manpage.md # brew(1) -- The Missing Package Manager for macOS (or Linux) > DEVELOPER COMMANDS > `update-python-resources` [`options`] `formula` [...]"
+ },
+ {
+  "release": "4.3.0",
+  "score": 0.941,
+  "lid": "s00287",
+  "old": "docs/Manpage.md # ENVIRONMENT",
+  "new": "docs/Manpage.md # brew(1) -- The Missing Package Manager for macOS (or Linux) > ENVIRONMENT"
+ },
+ {
+  "release": "4.3.0",
+  "score": 0.94,
+  "lid": "s00391",
+  "old": "docs/Manpage.md # COMMANDS > `tap` [`options`] [`user`*`/`*`repo`] [`URL`]",
+  "new": "docs/Manpage.md # brew(1) -- The Missing Package Manager for macOS (or Linux) > COMMANDS > `tap` [`options`] [`user`*`/`*`repo`] [`URL`]"
+ },
+ {
+  "release": "4.3.0",
+  "score": 0.935,
+  "lid": "s00462",
+  "old": "docs/Manpage.md # DEVELOPER COMMANDS > `bump` [`options`] [`formula`|`cask` ...]",
+  "new": "docs/Manpage.md # brew(1) -- The Missing Package Manager for macOS (or Linux) > DEVELOPER COMMANDS > `bump` [`options`] [`formula`|`cask` ...]"
+ },
+ {
+  "release": "4.3.0",
+  "score": 0.933,
+  "lid": "s00279",
+  "old": "docs/Manpage.md # SYNOPSIS",
+  "new": "docs/Manpage.md # brew(1) -- The Missing Package Manager for macOS (or Linux) > SYNOPSIS"
+ },
+ {
+  "release": "4.3.0",
+  "score": 0.922,
+  "lid": "s00335",
+  "old": "docs/Manpage.md # DEVELOPER COMMANDS > `tests` [`options`]",
+  "new": "docs/Manpage.md # brew(1) -- The Missing Package Manager for macOS (or Linux) > DEVELOPER COMMANDS > `tests` [`options`]"
+ },
+ {
+  "release": "4.3.0",
+  "score": 0.885,
+  "lid": "s00661",
+  "old": "docs/Manpage.md # OFFICIAL EXTERNAL COMMANDS > `which-formula` [`--explain`] `command` [...]",
+  "new": "docs/Manpage.md # brew(1) -- The Missing Package Manager for macOS (or Linux) > OFFICIAL EXTERNAL COMMANDS > `which-formula` [`--explain`] `command` [...]"
+ },
+ {
+  "release": "4.3.0",
+  "score": 0.865,
+  "lid": "s00402",
+  "old": "docs/Manpage.md # COMMANDS > `upgrade` [`options`] [`outdated_formula`|`outdated_cask` ...]",
+  "new": "docs/Manpage.md # brew(1) -- The Missing Package Manager for macOS (or Linux) > COMMANDS > `upgrade` [`options`] [`installed_formula`|`installed_cask` ...]"
+ },
+ {
+  "release": "4.3.0",
+  "score": 0.75,
+  "lid": "s00035",
+  "old": "docs/Brew-Test-Bot.md # Brew Test Bot",
+  "new": "docs/BrewTestBot.md # BrewTestBot"
+ },
+ {
+  "release": "4.3.0",
+  "score": 0.732,
+  "lid": "s00034",
+  "old": "docs/Brew-Test-Bot-For-Core-Contributors.md # Brew Test Bot for Maintainers > Bottling",
+  "new": "docs/BrewTestBot-For-Maintainers.md # BrewTestBot for Maintainers > Publishing Bottles"
+ },
+ {
+  "release": "4.3.0",
+  "score": 0.681,
+  "lid": "s00141",
+  "old": "docs/Homebrew-and-Python.md # Python > Python 3.y",
+  "new": "docs/Homebrew-and-Python.md # Python > Python 3"
+ },
+ {
+  "release": "4.3.0",
+  "score": 0.587,
+  "lid": "s00739",
+  "old": "docs/Acceptable-Formulae.md # Acceptable Formulae > Requirements for `homebrew/core` > Static libraries",
+  "new": "docs/Acceptable-Formulae.md # Acceptable Formulae > Requirements for `homebrew/core` > Shared vs. static libraries"
+ },
+ {
+  "release": "4.3.0",
+  "score": 0.561,
+  "lid": "s00289",
+  "old": "docs/Manpage.md # BUGS",
+  "new": "docs/Manpage.md # brew(1) -- The Missing Package Manager for macOS (or Linux) > BUGS"
+ },
+ {
+  "release": "4.3.0",
+  "score": 0.533,
+  "lid": "s00750",
+  "old": "docs/Manpage.md # COMMANDS > `setup-ruby`",
+  "new": "docs/Manpage.md # brew(1) -- The Missing Package Manager for macOS (or Linux) > COMMANDS > `setup-ruby [command]`"
+ },
+ {
+  "release": "4.4.0",
+  "score": 0.935,
+  "lid": "s00465",
+  "old": "docs/Manpage.md # brew(1) -- The Missing Package Manager for macOS (or Linux) > DEVELOPER COMMANDS > `typecheck`, `tc` [`options`]",
+  "new": "docs/Manpage.md # brew(1) -- The Missing Package Manager for macOS (or Linux) > DEVELOPER COMMANDS > `typecheck`, `tc` [`options`] [`tap` ...]"
+ },
+ {
+  "release": "4.4.0",
+  "score": 0.932,
+  "lid": "s00401",
+  "old": "docs/Manpage.md # brew(1) -- The Missing Package Manager for macOS (or Linux) > COMMANDS > `update-reset` [`path-to-tap-repository` ...]",
+  "new": "docs/Manpage.md # brew(1) -- The Missing Package Manager for macOS (or Linux) > COMMANDS > `update-reset` [`repository` ...]"
+ },
+ {
+  "release": "4.4.0",
+  "score": 0.917,
+  "lid": "s00776",
+  "old": "docs/Homebrew-and-Python.md # Python > PEP 668 (Python@3.12) and virtual environments",
+  "new": "docs/Homebrew-and-Python.md # Python > PEP 668 and virtual environments"
+ },
+ {
+  "release": "4.4.0",
+  "score": 0.902,
+  "lid": "s00200",
+  "old": "docs/Node-for-Formula-Authors.md # Node for Formula Authors > Installation > Installing global style modules with `std_npm_install_args` to `libexec`",
+  "new": "docs/Node-for-Formula-Authors.md # Node for Formula Authors > Installation > Installing global style modules with `std_npm_args` to `libexec`"
+ },
+ {
+  "release": "4.4.0",
+  "score": 0.88,
+  "lid": "s00323",
+  "old": "docs/Manpage.md # brew(1) -- The Missing Package Manager for macOS (or Linux) > DEVELOPER COMMANDS > `extract` [`--version=`] [`--force`] `formula` `tap`",
+  "new": "docs/Manpage.md # brew(1) -- The Missing Package Manager for macOS (or Linux) > DEVELOPER COMMANDS > `extract` [`--version=`] [`--git-revision=`] [`--force`] `formula` `tap`"
+ },
+ {
+  "release": "4.4.0",
+  "score": 0.849,
+  "lid": "s00400",
+  "old": "docs/Manpage.md # brew(1) -- The Missing Package Manager for macOS (or Linux) > COMMANDS > `update` [`options`]",
+  "new": "docs/Manpage.md # brew(1) -- The Missing Package Manager for macOS (or Linux) > COMMANDS > `update`, `up` [`options`]"
+ },
+ {
+  "release": "4.4.0",
+  "score": 0.84,
+  "lid": "s00445",
+  "old": "docs/How-to-Create-and-Maintain-a-Tap.md # How to Create and Maintain a Tap > Official Vendor Taps",
+  "new": "docs/How-to-Create-and-Maintain-a-Tap.md # How to Create and Maintain a Tap > Upstream taps"
+ },
+ {
+  "release": "4.4.0",
+  "score": 0.826,
+  "lid": "s00201",
+  "old": "docs/Node-for-Formula-Authors.md # Node for Formula Authors > Installation > Installing module dependencies locally with `local_npm_install_args`",
+  "new": "docs/Node-for-Formula-Authors.md # Node for Formula Authors > Installation > Installing module dependencies locally with `std_npm_args`"
+ },
+ {
+  "release": "4.4.0",
+  "score": 0.814,
+  "lid": "s00329",
+  "old": "docs/Manpage.md # brew(1) -- The Missing Package Manager for macOS (or Linux) > DEVELOPER COMMANDS > `prof` [`--stackprof`] `command` [...]",
+  "new": "docs/Manpage.md # brew(1) -- The Missing Package Manager for macOS (or Linux) > DEVELOPER COMMANDS > `prof` [`--stackprof`] [`--vernier`] `command` [...]"
+ },
+ {
+  "release": "4.4.0",
+  "score": 0.758,
+  "lid": "s00388",
+  "old": "docs/Manpage.md # brew(1) -- The Missing Package Manager for macOS (or Linux) > COMMANDS > `shellenv [bash|csh|fish|pwsh|sh|tcsh|zsh]`",
+  "new": "docs/Manpage.md # brew(1) -- The Missing Package Manager for macOS (or Linux) > COMMANDS > `shellenv` [`shell` ...]"
+ },
+ {
+  "release": "4.5.0",
+  "score": 0.964,
+  "lid": "s00348",
+  "old": "docs/Homebrew-on-Linux.md # Homebrew on Linux > Requirements > 32-bit x86 (incompatible)",
+  "new": "docs/Homebrew-on-Linux.md # Homebrew on Linux > Requirements > 32-bit x86 (Unsupported)"
+ },
+ {
+  "release": "4.5.0",
+  "score": 0.93,
+  "lid": "s00413",
+  "old": "docs/Manpage.md # brew(1) -- The Missing Package Manager for macOS (or Linux) > OFFICIAL EXTERNAL COMMANDS > `services` [`subcommand`]",
+  "new": "docs/Manpage.md # brew(1) -- The Missing Package Manager for macOS (or Linux) > COMMANDS > `services` [`subcommand`]"
+ },
+ {
+  "release": "4.5.0",
+  "score": 0.917,
+  "lid": "s00716",
+  "old": "docs/Homebrew-on-Linux.md # Homebrew on Linux > Requirements > Windows Subsystem for Linux (WSL) 1",
+  "new": "docs/Homebrew-on-Linux.md # Homebrew on Linux > Requirements > Windows Subsystem for Linux 1 (Tier 3 Support)"
+ },
+ {
+  "release": "4.5.0",
+  "score": 0.81,
+  "lid": "s00411",
+  "old": "docs/Manpage.md # brew(1) -- The Missing Package Manager for macOS (or Linux) > OFFICIAL EXTERNAL COMMANDS > `bundle` [`subcommand`]",
+  "new": "docs/Manpage.md # brew(1) -- The Missing Package Manager for macOS (or Linux) > COMMANDS > `bundle` [`subcommand`]"
+ },
+ {
+  "release": "4.5.0",
+  "score": 0.686,
+  "lid": "s00707",
+  "old": "docs/Linux-CI.md # Linux CI in `homebrew/core` > Why always use the latest version?",
+  "new": "docs/Linux-CI.md # Linux CI in `homebrew/core` > Why upgrade to a newer version?"
+ },
+ {
+  "release": "4.5.0",
+  "score": 0.576,
+  "lid": "s00347",
+  "old": "docs/Homebrew-on-Linux.md # Homebrew on Linux > Requirements > ARM (unsupported)",
+  "new": "docs/Homebrew-on-Linux.md # Homebrew on Linux > Requirements > ARM32 (Tier 3 Support)"
+ },
+ {
+  "release": "4.6.0",
+  "score": 0.929,
+  "lid": "s00708",
+  "old": "docs/Manpage.md # brew(1) -- The Missing Package Manager for macOS (or Linux) > DEVELOPER COMMANDS > `contributions` [--user=`email|username`] [`--repositories`*`=`] [*`--csv`]",
+  "new": "docs/Manpage.md # brew(1) -- The Missing Package Manager for macOS (or Linux) > DEVELOPER COMMANDS > `contributions` [`--user=`] [`--repositories=`] [`--from=`] [`--to=`] [`--csv`]"
+ },
+ {
+  "release": "4.6.0",
+  "score": 0.916,
+  "lid": "s00596",
+  "old": "docs/Cask-Cookbook.md # Cask Cookbook > Stanza descriptions > Stanza: `uninstall` > `uninstall` is required for casks that install using `pkg` or `installer manual:`",
+  "new": "docs/Cask-Cookbook.md # Cask Cookbook > Stanza descriptions > Stanza: `uninstall` > `uninstall` is required for casks that install using `pkg` or `installer`"
+ },
+ {
+  "release": "4.6.0",
+  "score": 0.9,
+  "lid": "s00129",
+  "old": "docs/Formula-Cookbook.md # Formula Cookbook > How to start over (reset to upstream `master`)",
+  "new": "docs/Formula-Cookbook.md # Formula Cookbook > How to start over (reset to upstream)"
+ },
+ {
+  "release": "4.6.0",
+  "score": 0.892,
+  "lid": "s00657",
+  "old": "docs/Manpage.md # brew(1) -- The Missing Package Manager for macOS (or Linux) > COMMANDS > `alias` [`alias` ... | `alias`=`command`]",
+  "new": "docs/Manpage.md # brew(1) -- The Missing Package Manager for macOS (or Linux) > COMMANDS > `alias` [`--edit`] [`alias`|`alias`=`command`]"
+ },
+ {
+  "release": "4.6.0",
+  "score": 0.838,
+  "lid": "s00761",
+  "old": "docs/Cask-Cookbook.md # Cask Cookbook > Stanza descriptions > Stanza: `deprecate!` / `disable!` > `date:` argument",
+  "new": "docs/Cask-Cookbook.md # Cask Cookbook > Stanza descriptions > Stanza: `deprecate!` / `disable!` > `date:` parameter"
+ },
+ {
+  "release": "4.6.0",
+  "score": 0.749,
+  "lid": "s00762",
+  "old": "docs/Cask-Cookbook.md # Cask Cookbook > Stanza descriptions > Stanza: `deprecate!` / `disable!` > `because:` argument",
+  "new": "docs/Cask-Cookbook.md # Cask Cookbook > Stanza descriptions > Stanza: `deprecate!` / `disable!` > `because:` parameter"
+ },
+ {
+  "release": "4.6.0",
+  "score": 0.721,
+  "lid": "s00622",
+  "old": "docs/Cask-Cookbook.md # Cask Cookbook > Stanza descriptions > Stanza: `version` > `version :latest`",
+  "new": "docs/Cask-Cookbook.md # Cask Cookbook > Stanza descriptions > Stanza: `version` > Special value `:latest`"
+ },
+ {
+  "release": "4.6.0",
+  "score": 0.715,
+  "lid": "s00493",
+  "old": "docs/Brew-Livecheck.md # `brew livecheck` > Behavior",
+  "new": "docs/Brew-Livecheck.md # `brew livecheck` > Behaviour"
+ },
+ {
+  "release": "5.0.0",
+  "score": 0.993,
+  "lid": "s00452",
+  "old": "docs/Manpage.md # brew(1) -- The Missing Package Manager for macOS (or Linux) > OFFICIAL EXTERNAL COMMANDS > `test-bot` [`options`] [`formula`]",
+  "new": "docs/Manpage.md # brew(1) -- The Missing Package Manager for macOS (or Linux) > DEVELOPER COMMANDS > `test-bot` [`options`] [`formula`]"
+ },
+ {
+  "release": "5.0.0",
+  "score": 0.96,
+  "lid": "s00662",
+  "old": "docs/Manpage.md # brew(1) -- The Missing Package Manager for macOS (or Linux) > OFFICIAL EXTERNAL COMMANDS > `which-update` [`options`] [`database`]",
+  "new": "docs/Manpage.md # brew(1) -- The Missing Package Manager for macOS (or Linux) > DEVELOPER COMMANDS > `which-update` [`options`] `database`"
+ },
+ {
+  "release": "5.0.0",
+  "score": 0.842,
+  "lid": "s00397",
+  "old": "docs/Manpage.md # brew(1) -- The Missing Package Manager for macOS (or Linux) > DEVELOPER COMMANDS > `unpack` [`options`] `formula` [...]",
+  "new": "docs/Manpage.md # brew(1) -- The Missing Package Manager for macOS (or Linux) > DEVELOPER COMMANDS > `unpack` [`options`] `formula`|`cask` [...]"
+ },
+ {
+  "release": "5.0.0",
+  "score": 0.812,
+  "lid": "s00659",
+  "old": "docs/Manpage.md # brew(1) -- The Missing Package Manager for macOS (or Linux) > OFFICIAL EXTERNAL COMMANDS > `command-not-found-init`",
+  "new": "docs/Manpage.md # brew(1) -- The Missing Package Manager for macOS (or Linux) > COMMANDS > `command-not-found-init`"
+ },
+ {
+  "release": "5.0.0",
+  "score": 0.723,
+  "lid": "s00517",
+  "old": "docs/Manpage.md # brew(1) -- The Missing Package Manager for macOS (or Linux) > DEVELOPER COMMANDS > `release` [`--major`] [`--minor`]",
+  "new": "docs/Manpage.md # brew(1) -- The Missing Package Manager for macOS (or Linux) > DEVELOPER COMMANDS > `release` [`options`]"
+ },
+ {
+  "release": "5.0.0",
+  "score": 0.669,
+  "lid": "s00661",
+  "old": "docs/Manpage.md # brew(1) -- The Missing Package Manager for macOS (or Linux) > OFFICIAL EXTERNAL COMMANDS > `which-formula` [`--explain`] `command` [...]",
+  "new": "docs/Manpage.md # brew(1) -- The Missing Package Manager for macOS (or Linux) > COMMANDS > `which-formula` [`--explain`] [`--skip-update`] `command` [...]"
+ },
+ {
+  "release": "5.1.0",
+  "score": 0.917,
+  "lid": "s00708",
+  "old": "docs/Manpage.md # brew(1) -- The Missing Package Manager for macOS (or Linux) > DEVELOPER COMMANDS > `contributions` [`--user=`] [`--repositories=`] [`--from=`] [`--to=`] [`--csv`]",
+  "new": "docs/Manpage.md # brew(1) -- The Missing Package Manager for macOS (or Linux) > DEVELOPER COMMANDS > `contributions` [`--user=`] [`--repositories=`] [`--quarter=`] [`--from=`] [`--to=`] [`--csv`]"
+ },
+ {
+  "release": "5.1.0",
+  "score": 0.717,
+  "lid": "s00864",
+  "old": "docs/Manpage.md # brew(1) -- The Missing Package Manager for macOS (or Linux) > DEVELOPER COMMANDS > `lgtm`",
+  "new": "docs/Manpage.md # brew(1) -- The Missing Package Manager for macOS (or Linux) > DEVELOPER COMMANDS > `lgtm` [`--online`]"
+ },
+ {
+  "release": "5.1.0",
+  "score": 0.693,
+  "lid": "s00387",
+  "old": "docs/Manpage.md # brew(1) -- The Missing Package Manager for macOS (or Linux) > DEVELOPER COMMANDS > `sh` [`--env=`] [`--cmd=`] [`file`]",
+  "new": "docs/Manpage.md # brew(1) -- The Missing Package Manager for macOS (or Linux) > DEVELOPER COMMANDS > `sh` [`options`] [`file`]"
+ },
+ {
+  "release": "5.1.0",
+  "score": 0.596,
+  "lid": "s00831",
+  "old": "docs/Tips-and-Tricks.md # Tips and Tricks > Use a caching proxy or mirror for Homebrew bottles",
+  "new": "docs/Tips-and-Tricks.md # Tips and Tricks > Use a caching proxy or mirror for Homebrew and data"
+ },
+ {
+  "release": "5.1.0",
+  "score": 0.5,
+  "lid": "s00709",
+  "old": "docs/Manpage.md # brew(1) -- The Missing Package Manager for macOS (or Linux) > DEVELOPER COMMANDS > `generate-man-completions`",
+  "new": "docs/Manpage.md # brew(1) -- The Missing Package Manager for macOS (or Linux) > DEVELOPER COMMANDS > `generate-man-completions` [`--no-exit-code`]"
+ },
+ {
+  "release": "6.0.0",
+  "score": 0.951,
+  "lid": "s00290",
+  "old": "docs/index.md # Documentation > Users",
+  "new": "docs/index.md # Users"
+ },
+ {
+  "release": "6.0.0",
+  "score": 0.925,
+  "lid": "s00785",
+  "old": "docs/README.md # Homebrew Docs > Usage",
+  "new": "docs/README.md # Homebrew Documentation > Usage"
+ },
+ {
+  "release": "6.0.0",
+  "score": 0.903,
+  "lid": "s00379",
+  "old": "docs/Manpage.md # brew(1) -- The Missing Package Manager for macOS (or Linux) > COMMANDS > `missing` [`--hide=`] [`formula` ...]",
+  "new": "docs/Manpage.md # brew(1) -- The Missing Package Manager for macOS (or Linux) > COMMANDS > `missing` [`--hide=`] [`formula`|`cask` ...]"
+ },
+ {
+  "release": "6.0.0",
+  "score": 0.875,
+  "lid": "s00784",
+  "old": "docs/README.md # Homebrew Docs",
+  "new": "docs/README.md # Homebrew Documentation"
+ },
+ {
+  "release": "6.0.0",
+  "score": 0.854,
+  "lid": "s00370",
+  "old": "docs/Manpage.md # brew(1) -- The Missing Package Manager for macOS (or Linux) > COMMANDS > `gist-logs` [`options`] `formula`",
+  "new": "docs/Manpage.md # brew(1) -- The Missing Package Manager for macOS (or Linux) > COMMANDS > `gist-logs` [`--new-issue`] [`--private`] `formula`"
+ },
+ {
+  "release": "6.0.0",
+  "score": 0.842,
+  "lid": "s00846",
+  "old": "docs/Manpage.md # brew(1) -- The Missing Package Manager for macOS (or Linux) > DEVELOPER COMMANDS > `update-perl-resources` [`options`] `formula` [...]",
+  "new": "docs/Manpage.md # brew(1) -- The Missing Package Manager for macOS (or Linux) > DEVELOPER COMMANDS > `update-perl-resources` [`--print-only`] [`--ignore-errors`] `formula` [...]"
+ },
+ {
+  "release": "6.0.0",
+  "score": 0.762,
+  "lid": "s00509",
+  "old": "docs/Deprecating-Disabling-and-Removing-Formulae.md # Deprecating, Disabling and Removing Formulae > Removal",
+  "new": "docs/Deprecating-Disabling-and-Removing.md # Deprecating, Disabling and Removing > Formulae and casks > When to remove formulae"
+ },
+ {
+  "release": "6.0.0",
+  "score": 0.725,
+  "lid": "s00510",
+  "old": "docs/Deprecating-Disabling-and-Removing-Formulae.md # Deprecating, Disabling and Removing Formulae > Deprecate and Disable Reasons",
+  "new": "docs/Deprecating-Disabling-and-Removing.md # Deprecating, Disabling and Removing > Formulae and casks > Deprecate and Disable Reasons"
+ },
+ {
+  "release": "6.0.0",
+  "score": 0.669,
+  "lid": "s00661",
+  "old": "docs/Manpage.md # brew(1) -- The Missing Package Manager for macOS (or Linux) > COMMANDS > `which-formula` [`--explain`] [`--skip-update`] `command` [...]",
+  "new": "docs/Manpage.md # brew(1) -- The Missing Package Manager for macOS (or Linux) > COMMANDS > `which-formula` [`--explain`] `command` [...]"
+ },
+ {
+  "release": "6.0.0",
+  "score": 0.667,
+  "lid": "s00382",
+  "old": "docs/Manpage.md # brew(1) -- The Missing Package Manager for macOS (or Linux) > COMMANDS > `pin` `installed_formula` [...]",
+  "new": "docs/Manpage.md # brew(1) -- The Missing Package Manager for macOS (or Linux) > COMMANDS > `pin` [`--formula`] [`--cask`] `installed_formula`|`installed_cask` [...]"
+ },
+ {
+  "release": "6.0.0",
+  "score": 0.595,
+  "lid": "s00380",
+  "old": "docs/Manpage.md # brew(1) -- The Missing Package Manager for macOS (or Linux) > COMMANDS > `options` [`options`] [`formula` ...]",
+  "new": "docs/Manpage.md # brew(1) -- The Missing Package Manager for macOS (or Linux) > COMMANDS > `options` [`--compact`] [`--installed`] [`formula` ...]"
+ },
+ {
+  "release": "6.0.0",
+  "score": 0.582,
+  "lid": "s00398",
+  "old": "docs/Manpage.md # brew(1) -- The Missing Package Manager for macOS (or Linux) > COMMANDS > `unpin` `installed_formula` [...]",
+  "new": "docs/Manpage.md # brew(1) -- The Missing Package Manager for macOS (or Linux) > COMMANDS > `unpin` [`--formula`] [`--cask`] `installed_formula`|`installed_cask` [...]"
+ },
+ {
+  "release": "7.0.0",
+  "score": 0.998,
+  "lid": "s00373",
+  "old": "docs/Manpage.md # brew(1) -- The Missing Package Manager for macOS (or Linux) > COMMANDS > `install` [`options`] `formula`|`cask` [...]",
+  "new": "docs/Manpage.md # brew(1) -- The Package Manager for Everywhere > COMMANDS > `install` [`options`] `formula`|`cask` [...]"
+ },
+ {
+  "release": "7.0.0",
+  "score": 0.997,
+  "lid": "s00402",
+  "old": "docs/Manpage.md # brew(1) -- The Missing Package Manager for macOS (or Linux) > COMMANDS > `upgrade` [`options`] [`installed_formula`|`installed_cask` ...]",
+  "new": "docs/Manpage.md # brew(1) -- The Package Manager for Everywhere > COMMANDS > `upgrade` [`options`] [`installed_formula`|`installed_cask` ...]"
+ },
+ {
+  "release": "7.0.0",
+  "score": 0.996,
+  "lid": "s00385",
+  "old": "docs/Manpage.md # brew(1) -- The Missing Package Manager for macOS (or Linux) > COMMANDS > `reinstall` [`options`] `formula`|`cask` [...]",
+  "new": "docs/Manpage.md # brew(1) -- The Package Manager for Everywhere > COMMANDS > `reinstall` [`options`] `formula`|`cask` [...]"
+ },
+ {
+  "release": "7.0.0",
+  "score": 0.993,
+  "lid": "s00922",
+  "old": "docs/Supply-Chain-Security.md # Software Supply Chain Security > Recent incidents in other ecosystems",
+  "new": "docs/Homebrew-Security-and-Supply-Chain.md # Homebrew Security and Supply Chain > Recent incidents in other ecosystems"
+ },
+ {
+  "release": "7.0.0",
+  "score": 0.986,
+  "lid": "s00411",
+  "old": "docs/Manpage.md # brew(1) -- The Missing Package Manager for macOS (or Linux) > COMMANDS > `bundle` [`subcommand`]",
+  "new": "docs/Manpage.md # brew(1) -- The Package Manager for Everywhere > COMMANDS > `bundle` [`subcommand`]"
+ },
+ {
+  "release": "7.0.0",
+  "score": 0.984,
+  "lid": "s00932",
+  "old": "docs/Supply-Chain-Security.md # Software Supply Chain Security > How Homebrew is different > Sandboxing",
+  "new": "docs/Homebrew-Security-and-Supply-Chain.md # Homebrew Security and Supply Chain > How Homebrew is different > Sandboxing"
+ },
+ {
+  "release": "7.0.0",
+  "score": 0.984,
+  "lid": "s00452",
+  "old": "docs/Manpage.md # brew(1) -- The Missing Package Manager for macOS (or Linux) > DEVELOPER COMMANDS > `test-bot` [`options`] [`formula`]",
+  "new": "docs/Manpage.md # brew(1) -- The Package Manager for Everywhere > DEVELOPER COMMANDS > `test-bot` [`options`] [`formula`]"
+ },
+ {
+  "release": "7.0.0",
+  "score": 0.984,
+  "lid": "s00937",
+  "old": "docs/Supply-Chain-Security.md # Software Supply Chain Security > Trust model comparison",
+  "new": "docs/Homebrew-Security-and-Supply-Chain.md # Homebrew Security and Supply Chain > Trust model comparison"
+ },
+ {
+  "release": "7.0.0",
+  "score": 0.984,
+  "lid": "s00372",
+  "old": "docs/Manpage.md # brew(1) -- The Missing Package Manager for macOS (or Linux) > COMMANDS > `info`, `abv` [`options`] [`formula`|`cask` ...]",
+  "new": "docs/Manpage.md # brew(1) -- The Package Manager for Everywhere > COMMANDS > `info`, `abv` [`options`] [`formula`|`cask` ...]"
+ },
+ {
+  "release": "7.0.0",
+  "score": 0.982,
+  "lid": "s00318",
+  "old": "docs/Manpage.md # brew(1) -- The Missing Package Manager for macOS (or Linux) > DEVELOPER COMMANDS > `audit` [`options`] [`formula`|`cask` ...]",
+  "new": "docs/Manpage.md # brew(1) -- The Package Manager for Everywhere > DEVELOPER COMMANDS > `audit` [`options`] [`formula`|`cask` ...]"
+ },
+ {
+  "release": "7.0.0",
+  "score": 0.981,
+  "lid": "s00935",
+  "old": "docs/Supply-Chain-Security.md # Software Supply Chain Security > How Homebrew is different > Cooldowns on riskier ecosystems",
+  "new": "docs/Homebrew-Security-and-Supply-Chain.md # Homebrew Security and Supply Chain > How Homebrew is different > Cooldowns on riskier ecosystems"
+ },
+ {
+  "release": "7.0.0",
+  "score": 0.979,
+  "lid": "s00365",
+  "old": "docs/Manpage.md # brew(1) -- The Missing Package Manager for macOS (or Linux) > COMMANDS > `deps` [`options`] [`formula`|`cask` ...]",
+  "new": "docs/Manpage.md # brew(1) -- The Package Manager for Everywhere > COMMANDS > `deps` [`options`] [`formula`|`cask` ...]"
+ },
+ {
+  "release": "7.0.0",
+  "score": 0.976,
+  "lid": "s00376",
+  "old": "docs/Manpage.md # brew(1) -- The Missing Package Manager for macOS (or Linux) > COMMANDS > `list`, `ls` [`options`] [`installed_formula`|`installed_cask` ...]",
+  "new": "docs/Manpage.md # brew(1) -- The Package Manager for Everywhere > COMMANDS > `list`, `ls` [`options`] [`installed_formula`|`installed_cask` ...]"
+ },
+ {
+  "release": "7.0.0",
+  "score": 0.975,
+  "lid": "s00936",
+  "old": "docs/Supply-Chain-Security.md # Software Supply Chain Security > How Homebrew is different > Prioritising security over backwards compatibility",
+  "new": "docs/Homebrew-Security-and-Supply-Chain.md # Homebrew Security and Supply Chain > How Homebrew is different > Prioritising security over backwards compatibility"
+ },
+ {
+  "release": "7.0.0",
+  "score": 0.973,
+  "lid": "s00938",
+  "old": "docs/Supply-Chain-Security.md # Software Supply Chain Security > Looking ahead",
+  "new": "docs/Homebrew-Security-and-Supply-Chain.md # Homebrew Security and Supply Chain > Looking ahead"
+ },
+ {
+  "release": "7.0.0",
+  "score": 0.969,
+  "lid": "s00391",
+  "old": "docs/Manpage.md # brew(1) -- The Missing Package Manager for macOS (or Linux) > COMMANDS > `tap` [`options`] [`user`*`/`*`repo`] [`URL`]",
+  "new": "docs/Manpage.md # brew(1) -- The Package Manager for Everywhere > COMMANDS > `tap` [`options`] [`user`*`/`*`repo`] [`URL`]"
+ },
+ {
+  "release": "7.0.0",
+  "score": 0.968,
+  "lid": "s00913",
+  "old": "docs/Manpage.md # brew(1) -- The Missing Package Manager for macOS (or Linux) > COMMANDS > `trust` [`options`] [`target` ...]",
+  "new": "docs/Manpage.md # brew(1) -- The Package Manager for Everywhere > COMMANDS > `trust` [`options`] [`target` ...]"
+ },
+ {
+  "release": "7.0.0",
+  "score": 0.964,
+  "lid": "s00069",
+  "old": "docs/FAQ.md # FAQ (Frequently Asked Questions) > My Mac `.app`s don’t find Homebrew utilities",
+  "new": "docs/FAQ.md # FAQ (Frequently Asked Questions) > My macOS `.app`s don’t find Homebrew utilities"
+ },
+ {
+  "release": "7.0.0",
+  "score": 0.959,
+  "lid": "s00821",
+  "old": "docs/Manpage.md # brew(1) -- The Missing Package Manager for macOS (or Linux) > DEVELOPER COMMANDS > `verify` [`options`] `formula` [...]",
+  "new": "docs/Manpage.md # brew(1) -- The Package Manager for Everywhere > DEVELOPER COMMANDS > `verify` [`options`] `formula` [...]"
+ },
+ {
+  "release": "7.0.0",
+  "score": 0.958,
+  "lid": "s00468",
+  "old": "docs/Manpage.md # brew(1) -- The Missing Package Manager for macOS (or Linux) > SPECIFYING CASKS",
+  "new": "docs/Manpage.md # brew(1) -- The Package Manager for Everywhere > SPECIFYING CASKS"
+ },
+ {
+  "release": "7.0.0",
+  "score": 0.951,
+  "lid": "s00413",
+  "old": "docs/Manpage.md # brew(1) -- The Missing Package Manager for macOS (or Linux) > COMMANDS > `services` [`subcommand`]",
+  "new": "docs/Manpage.md # brew(1) -- The Package Manager for Everywhere > COMMANDS > `services` [`subcommand`]"
+ },
+ {
+  "release": "7.0.0",
+  "score": 0.948,
+  "lid": "s00335",
+  "old": "docs/Manpage.md # brew(1) -- The Missing Package Manager for macOS (or Linux) > DEVELOPER COMMANDS > `tests` [`options`]",
+  "new": "docs/Manpage.md # brew(1) -- The Package Manager for Everywhere > DEVELOPER COMMANDS > `tests` [`options`]"
+ },
+ {
+  "release": "7.0.0",
+  "score": 0.947,
+  "lid": "s00931",
+  "old": "docs/Supply-Chain-Security.md # Software Supply Chain Security > How Homebrew is different > No arbitrary code execution on install by default",
+  "new": "docs/Homebrew-Security-and-Supply-Chain.md # Homebrew Security and Supply Chain > How Homebrew is different > No arbitrary code execution on install by default"
+ },
+ {
+  "release": "7.0.0",
+  "score": 0.946,
+  "lid": "s00287",
+  "old": "docs/Manpage.md # brew(1) -- The Missing Package Manager for macOS (or Linux) > ENVIRONMENT",
+  "new": "docs/Manpage.md # brew(1) -- The Package Manager for Everywhere > ENVIRONMENT"
+ },
+ {
+  "release": "7.0.0",
+  "score": 0.936,
+  "lid": "s00923",
+  "old": "docs/Supply-Chain-Security.md # Software Supply Chain Security > How Homebrew is different",
+  "new": "docs/Homebrew-Security-and-Supply-Chain.md # Homebrew Security and Supply Chain > How Homebrew is different"
+ },
+ {
+  "release": "7.0.0",
+  "score": 0.929,
+  "lid": "s00467",
+  "old": "docs/Manpage.md # brew(1) -- The Missing Package Manager for macOS (or Linux) > DEVELOPER COMMANDS > `update-python-resources` [`options`] `formula` [...]",
+  "new": "docs/Manpage.md # brew(1) -- The Package Manager for Everywhere > DEVELOPER COMMANDS > `update-python-resources` [`options`] `formula` [...]"
+ },
+ {
+  "release": "7.0.0",
+  "score": 0.904,
+  "lid": "s00753",
+  "old": "docs/Tips-and-Tricks.md # Tips and Tricks > Appoint Homebrew Cask to manage a manually-installed app",
+  "new": "docs/Tips-and-Tricks.md # Tips and Tricks > Adopt a manually installed app as a cask"
+ },
+ {
+  "release": "7.0.0",
+  "score": 0.902,
+  "lid": "s00926",
+  "old": "docs/Supply-Chain-Security.md # Software Supply Chain Security > How Homebrew is different > No trust in third-party repositories",
+  "new": "docs/Homebrew-Security-and-Supply-Chain.md # Homebrew Security and Supply Chain > How Homebrew is different > No trust in third-party repositories"
+ },
+ {
+  "release": "7.0.0",
+  "score": 0.898,
+  "lid": "s00458",
+  "old": "docs/License-Guidelines.md # License Guidelines > Complex SPDX License Expressions",
+  "new": "docs/Licence-Guidelines.md # Licence Guidelines > Complex SPDX licence expressions"
+ },
+ {
+  "release": "7.0.0",
+  "score": 0.893,
+  "lid": "s00842",
+  "old": "docs/MCP-Server.md # Homebrew's MCP Server > Configuration > Example configuration for VSCode",
+  "new": "docs/MCP-Server.md # Homebrew's MCP Server > Configuration > Example configuration for VS Code"
+ },
+ {
+  "release": "7.0.0",
+  "score": 0.881,
+  "lid": "s00921",
+  "old": "docs/Supply-Chain-Security.md # Software Supply Chain Security",
+  "new": "docs/Homebrew-Security-and-Supply-Chain.md # Homebrew Security and Supply Chain"
+ },
+ {
+  "release": "7.0.0",
+  "score": 0.873,
+  "lid": "s00459",
+  "old": "docs/License-Guidelines.md # License Guidelines > Specifying Forbidden Licenses",
+  "new": "docs/Licence-Guidelines.md # Licence Guidelines > Specifying forbidden licences"
+ },
+ {
+  "release": "7.0.0",
+  "score": 0.847,
+  "lid": "s00929",
+  "old": "docs/Supply-Chain-Security.md # Software Supply Chain Security > How Homebrew is different > Bottles built by Homebrew",
+  "new": "docs/Homebrew-Security-and-Supply-Chain.md # Homebrew Security and Supply Chain > How Homebrew is different > Bottles built by Homebrew"
+ },
+ {
+  "release": "7.0.0",
+  "score": 0.829,
+  "lid": "s00912",
+  "old": "docs/Manpage.md # brew(1) -- The Missing Package Manager for macOS (or Linux) > COMMANDS > `exec`, `x` [`--formulae=`*`formulae`*] [`--`] `command` [`args` ...]",
+  "new": "docs/Manpage.md # brew(1) -- The Package Manager for Everywhere > COMMANDS > `exec`, `x` [`--formulae=`*`formulae`*] [`--sandbox=`*`path`*] [`--deny-network`] [`--`] `command` [`args` ...]"
+ },
+ {
+  "release": "7.0.0",
+  "score": 0.817,
+  "lid": "s00615",
+  "old": "docs/Cask-Cookbook.md # Cask Cookbook > Stanza descriptions > Stanza: `url` > SourceForge/OSDN URLs",
+  "new": "docs/Cask-Cookbook.md # Cask Cookbook > Stanza descriptions > Stanza: `url` > SourceForge URLs"
+ },
+ {
+  "release": "7.0.0",
+  "score": 0.812,
+  "lid": "s00487",
+  "old": "docs/Manpage.md # brew(1) -- The Missing Package Manager for macOS (or Linux) > DEVELOPER COMMANDS > `tap-new` [`options`] `user`*`/`*`repo`",
+  "new": "docs/Manpage.md # brew(1) -- The Package Manager for Everywhere > DEVELOPER COMMANDS > `tap-new` [`options`] `user`*`/`*`repo`"
+ },
+ {
+  "release": "7.0.0",
+  "score": 0.798,
+  "lid": "s00375",
+  "old": "docs/Manpage.md # brew(1) -- The Missing Package Manager for macOS (or Linux) > COMMANDS > `link`, `ln` [`options`] `installed_formula` [...]",
+  "new": "docs/Manpage.md # brew(1) -- The Package Manager for Everywhere > COMMANDS > `link`, `ln` [`options`] `installed_formula`|`installed_cask` [...]"
+ },
+ {
+  "release": "7.0.0",
+  "score": 0.79,
+  "lid": "s00399",
+  "old": "docs/Manpage.md # brew(1) -- The Missing Package Manager for macOS (or Linux) > COMMANDS > `untap` [`--force`] `tap` [...]",
+  "new": "docs/Manpage.md # brew(1) -- The Package Manager for Everywhere > COMMANDS > `untap` [`--force`] `tap` [...]"
+ },
+ {
+  "release": "7.0.0",
+  "score": 0.788,
+  "lid": "s00457",
+  "old": "docs/License-Guidelines.md # License Guidelines > Specifying a License",
+  "new": "docs/Licence-Guidelines.md # Licence Guidelines > Specifying a licence"
+ },
+ {
+  "release": "7.0.0",
+  "score": 0.774,
+  "lid": "s00329",
+  "old": "docs/Manpage.md # brew(1) -- The Missing Package Manager for macOS (or Linux) > DEVELOPER COMMANDS > `prof` [`--stackprof`] [`--vernier`] `command` [...]",
+  "new": "docs/Manpage.md # brew(1) -- The Package Manager for Everywhere > DEVELOPER COMMANDS > `prof` [`options`] `command` [...]"
+ },
+ {
+  "release": "7.0.0",
+  "score": 0.75,
+  "lid": "s00310",
+  "old": "docs/Shell-Completion.md # `brew` Shell Completion > Configuring Completions in `fish`",
+  "new": "docs/Shell-Completion.md # `brew` Shell Completion > fish"
+ },
+ {
+  "release": "7.0.0",
+  "score": 0.742,
+  "lid": "s00396",
+  "old": "docs/Manpage.md # brew(1) -- The Missing Package Manager for macOS (or Linux) > COMMANDS > `unlink` [`--dry-run`] `installed_formula` [...]",
+  "new": "docs/Manpage.md # brew(1) -- The Package Manager for Everywhere > COMMANDS > `unlink` [`options`] `installed_formula`|`installed_cask` [...]"
+ },
+ {
+  "release": "7.0.0",
+  "score": 0.738,
+  "lid": "s00456",
+  "old": "docs/License-Guidelines.md # License Guidelines",
+  "new": "docs/Licence-Guidelines.md # Licence Guidelines"
+ },
+ {
+  "release": "7.0.0",
+  "score": 0.722,
+  "lid": "s00044",
+  "old": "docs/Common-Issues.md # Common Issues > Running `brew` > Ruby: `bad interpreter: /usr/bin/ruby^M: no such file or directory`",
+  "new": "docs/Common-Issues.md # Common Issues > Running `brew` > `bad interpreter: /usr/bin/ruby^M`"
+ },
+ {
+  "release": "7.0.0",
+  "score": 0.703,
+  "lid": "s00924",
+  "old": "docs/Supply-Chain-Security.md # Software Supply Chain Security > How Homebrew is different > Human review on all changes",
+  "new": "docs/Homebrew-Security-and-Supply-Chain.md # Homebrew Security and Supply Chain > How Homebrew is different > Human review on all changes"
+ },
+ {
+  "release": "7.0.0",
+  "score": 0.696,
+  "lid": "s00930",
+  "old": "docs/Supply-Chain-Security.md # Software Supply Chain Security > How Homebrew is different > Layered infrastructure with cross-checks",
+  "new": "docs/Homebrew-Security-and-Supply-Chain.md # Homebrew Security and Supply Chain > How Homebrew is different > Layered infrastructure with cross-checks"
+ },
+ {
+  "release": "7.0.0",
+  "score": 0.691,
+  "lid": "s00308",
+  "old": "docs/Shell-Completion.md # `brew` Shell Completion > Configuring Completions in `bash`",
+  "new": "docs/Shell-Completion.md # `brew` Shell Completion > Bash"
+ },
+ {
+  "release": "7.0.0",
+  "score": 0.677,
+  "lid": "s00711",
+  "old": "docs/Cask-Cookbook.md # Cask Cookbook > Stanza descriptions > Stanza: `*flight`",
+  "new": "docs/Cask-Cookbook.md # Cask Cookbook > Stanza descriptions > Stanza: `*flight_steps`"
+ },
+ {
+  "release": "7.0.0",
+  "score": 0.667,
+  "lid": "s00270",
+  "old": "docs/Taps.md # Taps (Third-Party Repositories) > Repository naming conventions and assumptions",
+  "new": "docs/Taps.md # Taps (Third-Party Repositories) > Repository naming conventions"
+ },
+ {
+  "release": "7.0.0",
+  "score": 0.666,
+  "lid": "s00325",
+  "old": "docs/Manpage.md # brew(1) -- The Missing Package Manager for macOS (or Linux) > DEVELOPER COMMANDS > `irb` [`--examples`] [`--pry`]",
+  "new": "docs/Manpage.md # brew(1) -- The Package Manager for Everywhere > DEVELOPER COMMANDS > `irb` [`--examples`]"
+ },
+ {
+  "release": "7.0.0",
+  "score": 0.662,
+  "lid": "s00708",
+  "old": "docs/Manpage.md # brew(1) -- The Missing Package Manager for macOS (or Linux) > DEVELOPER COMMANDS > `contributions` [`--user=`] [`--repositories=`] [`--quarter=`] [`--from=`] [`--to=`] [`--csv`]",
+  "new": "docs/Manpage.md # brew(1) -- The Package Manager for Everywhere > DEVELOPER COMMANDS > `contributions` [`--user=`] [`--repositories=`] [`--quarter=`] [`--from=`] [`--to=`] [`--csv`] [`--maintainer-report-csv=`]"
+ },
+ {
+  "release": "7.0.0",
+  "score": 0.657,
+  "lid": "s00265",
+  "old": "docs/Xcode.md # Xcode > Supported Xcode versions",
+  "new": "docs/Xcode.md # Xcode and Command Line Tools Maintenance > Supported versions"
+ },
+ {
+  "release": "7.0.0",
+  "score": 0.619,
+  "lid": "s00263",
+  "old": "docs/Troubleshooting.md # Troubleshooting > Check to see if the issue has been reported",
+  "new": "docs/Troubleshooting.md # Troubleshooting > Search existing reports"
+ },
+ {
+  "release": "7.0.0",
+  "score": 0.61,
+  "lid": "s00271",
+  "old": "docs/Taps.md # Taps (Third-Party Repositories) > Formula with duplicate names",
+  "new": "docs/Taps.md # Taps (Third-Party Repositories) > Duplicate names"
+ },
+ {
+  "release": "7.0.0",
+  "score": 0.6,
+  "lid": "s00524",
+  "old": "docs/Acceptable-Casks.md # Acceptable Casks > Finding a Home For Your Cask > Regional and Localized",
+  "new": "docs/Acceptable-Casks.md # Acceptable Casks > Requirements for `homebrew/cask` > Regional and localised editions"
+ },
+ {
+  "release": "7.0.0",
+  "score": 0.579,
+  "lid": "s00739",
+  "old": "docs/Acceptable-Formulae.md # Acceptable Formulae > Requirements for `homebrew/core` > Shared vs. static libraries",
+  "new": "docs/Acceptable-Formulae.md # Acceptable Formulae > Requirements for `homebrew/core` > Shared and static libraries"
+ },
+ {
+  "release": "7.0.0",
+  "score": 0.573,
+  "lid": "s00764",
+  "old": "docs/Cask-Cookbook.md # Cask Cookbook > Token reference > Converting the simplified name to a token > Casks pinned to development channels",
+  "new": "docs/Cask-Cookbook.md # Cask Cookbook > Token reference > Converting the simplified name to a token > Casks for alternative release channels"
+ },
+ {
+  "release": "7.0.0",
+  "score": 0.561,
+  "lid": "s00874",
+  "old": "docs/Rename-A-Formula.md # Renaming a Formula or Cask > Renaming a Cask",
+  "new": "docs/Rename-A-Formula.md # Renaming a Formula or Cask > Casks"
+ },
+ {
+  "release": "7.0.0",
+  "score": 0.561,
+  "lid": "s00822",
+  "old": "docs/Shell-Completion.md # `brew` Shell Completion > Configuring Completions in `pwsh`",
+  "new": "docs/Shell-Completion.md # `brew` Shell Completion > PowerShell"
+ },
+ {
+  "release": "7.0.0",
+  "score": 0.56,
+  "lid": "s00526",
+  "old": "docs/Acceptable-Casks.md # Acceptable Casks > Finding a Home For Your Cask > Forks and apps with conflicting names",
+  "new": "docs/Acceptable-Casks.md # Acceptable Casks > Requirements for `homebrew/cask` > Forks and apps with conflicting names"
+ },
+ {
+  "release": "7.0.0",
+  "score": 0.502,
+  "lid": "s00521",
+  "old": "docs/Acceptable-Casks.md # Acceptable Casks > Finding a Home For Your Cask > Stable versions",
+  "new": "docs/Acceptable-Casks.md # Acceptable Casks > Requirements for `homebrew/cask` > Platform compatibility and macOS security protections"
+ },
+ {
+  "release": "7.0.0",
+  "score": 0.5,
+  "lid": "s00814",
+  "old": "docs/BrewTestBot-For-Maintainers.md # BrewTestBot for Maintainers > Rebottling",
+  "new": "docs/BrewTestBot-For-Maintainers.md # BrewTestBot for Maintainers > Rebottling an existing formula"
+ },
+ {
+  "release": "7.0.0",
+  "score": 0.5,
+  "lid": "s00051",
+  "old": "docs/Common-Issues.md # Common Issues > Upgrading macOS",
+  "new": "docs/Common-Issues.md # Common Issues > After a macOS upgrade"
+ },
+ {
+  "release": "7.0.0",
+  "score": 0.48,
+  "lid": "s00884",
+  "old": "docs/Cask-Cookbook.md # Cask Cookbook > Stanza descriptions > Stanza: `*flight` > File preparation steps",
+  "new": "docs/Cask-Cookbook.md # Cask Cookbook > Stanza descriptions > Stanza: `*flight_steps` > File preparation steps"
+ },
+ {
+  "release": "7.0.0",
+  "score": 0.478,
+  "lid": "s00244",
+  "old": "docs/Rename-A-Formula.md # Renaming a Formula or Cask > Renaming a Formula",
+  "new": "docs/Rename-A-Formula.md # Renaming a Formula or Cask > Formulae"
+ },
+ {
+  "release": "7.0.0",
+  "score": 0.477,
+  "lid": "s00034",
+  "old": "docs/BrewTestBot-For-Maintainers.md # BrewTestBot for Maintainers > Publishing Bottles",
+  "new": "docs/BrewTestBot-For-Maintainers.md # BrewTestBot for Maintainers > Publishing bottles from a pull request"
+ },
+ {
+  "release": "7.0.0",
+  "score": 0.476,
+  "lid": "s00167",
+  "old": "docs/How-to-Build-Software-Outside-Homebrew-with-Homebrew-keg-only-Dependencies.md # How to Build Software Outside Homebrew with Homebrew `keg_only` Dependencies > How do I use those tools outside of Homebrew? > `pkg-config` detection",
+  "new": "docs/How-to-Build-Software-Outside-Homebrew-with-Homebrew-keg-only-Dependencies.md # Building Software with Homebrew Keg-Only Dependencies > `pkg-config`"
+ },
+ {
+  "release": "7.0.0",
+  "score": 0.472,
+  "lid": "s00815",
+  "old": "docs/Common-Issues.md # Common Issues > Possible `curl` issues",
+  "new": "docs/Common-Issues.md # Common Issues > Installation and downloads > `curl` configuration"
+ },
+ {
+  "release": "7.0.0",
+  "score": 0.465,
+  "lid": "s00300",
+  "old": "docs/Xcode.md # Xcode > Updating for new Xcode releases",
+  "new": "docs/Xcode.md # Xcode and Command Line Tools Maintenance > Updating for a release"
+ },
+ {
+  "release": "7.0.0",
+  "score": 0.46,
+  "lid": "s00309",
+  "old": "docs/Shell-Completion.md # `brew` Shell Completion > Configuring Completions in `zsh`",
+  "new": "docs/Shell-Completion.md # `brew` Shell Completion > zsh"
+ },
+ {
+  "release": "7.0.0",
+  "score": 0.459,
+  "lid": "s00536",
+  "old": "docs/FAQ.md # FAQ (Frequently Asked Questions) > Why aren’t some apps included during `brew upgrade`?",
+  "new": "docs/FAQ.md # FAQ (Frequently Asked Questions) > How does `brew upgrade` handle apps that update themselves?"
+ },
+ {
+  "release": "7.0.0",
+  "score": 0.456,
+  "lid": "s00006",
+  "old": "docs/Acceptable-Formulae.md # Acceptable Formulae > Requirements for `homebrew/core` > Stable versions",
+  "new": "docs/Acceptable-Formulae.md # Acceptable Formulae > Requirements for `homebrew/core` > Stable releases"
+ },
+ {
+  "release": "7.0.22",
+  "score": 0.917,
+  "lid": "s00452",
+  "old": "docs/Manpage.md # brew(1) -- The Package Manager for Everywhere > DEVELOPER COMMANDS > `test-bot` [`options`] [`formula`]",
+  "new": "docs/Manpage.md # brew(1) -- The Package Manager for Everywhere > DEVELOPER COMMANDS > `test-bot` [`options`] [`formula`|`cask`]"
+ },
+ {
+  "release": "7.0.22",
+  "score": 0.875,
+  "lid": "s00736",
+  "old": "docs/Reproducible-Builds.md # Reproducible Builds > Build time",
+  "new": "docs/Reproducible-Builds.md # Reproducible Builds > Date and time"
+ }
+]

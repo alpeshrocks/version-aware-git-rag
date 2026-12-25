@@ -1,0 +1,18 @@
+{
+ "what": "Sections matched by content because the name changed. 40 drawn with seed 11 from the 133 matches scoring under 0.8 (of 463 that were not identical).",
+ "command": "uv run python scripts/sample_matches.py",
+ "checked_by": "the coding assistant that built this repository, reading old and new text side by side",
+ "sampled": 40,
+ "wrong": 2,
+ "wrong_items": [
+  {
+   "number": 5,
+   "why": "'Stable versions' of Acceptable Casks was linked to 'Platform compatibility and macOS security protections' when the page was rewritten in 7.0.0"
+  },
+  {
+   "number": 32,
+   "why": "the SEE ALSO list of one page was linked to the SEE ALSO list of the manual page"
+  }
+ ],
+ "note": "This is the hardest part of the matches, so the rate does not describe the easy ones."
+}

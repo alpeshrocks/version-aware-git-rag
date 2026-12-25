@@ -1,0 +1,53 @@
+An invented project, tidepool, with releases v1.0.0, v1.1.0, v2.0.0, v2.1.0.
+
+Q: What is the largest upload?
+The largest upload is 2 GB per file.
+
+Source:   docs/Limits.md | Limits > Upload size
+Release:  v2.1.0
+This section text holds for: v2.1.0 (current)
+
+Warning: An older release says something different (v1.0.0):
+  The largest upload is 50 MB per file.
+
+Warning: An older release says something different (v1.1.0 to v2.0.0):
+  The largest upload is 200 MB per file.
+------------------------------------------------------------------------------
+Q: In tidepool 1.1, what is the largest upload?
+The largest upload is 200 MB per file.
+
+Source:   docs/Limits.md | Limits > Upload size
+Release:  v1.1.0
+This section text holds for: v1.1.0 to v2.0.0
+
+Warning: An older release says something different (v1.0.0):
+  The largest upload is 50 MB per file.
+
+Warning: A newer release says something different (v2.1.0):
+  The largest upload is 2 GB per file.
+------------------------------------------------------------------------------
+Q: In 1.0, which Python does it need?
+Tidepool needs Python 3.8 or newer.
+
+Source:   docs/Setup.md | Setup > Requirements
+Release:  v1.0.0
+This section text holds for: v1.0.0 to v1.1.0
+
+Warning: A newer release says something different (v2.0.0 to v2.1.0):
+  Tidepool needs Python 3.10 or newer.
+------------------------------------------------------------------------------
+Q: When did the largest upload change?
+Changed in release v2.1.0 (2025-01-15): The largest upload is 200 MB per file.  ->  The largest upload is 2 GB per file.
+
+Other changes to the same section:
+  v1.1.0 (2023-09-12): The largest upload is 50 MB per file.  ->  The largest upload is 200 MB per file.
+
+Source:   docs/Limits.md | Limits > Upload size
+------------------------------------------------------------------------------
+Q: How many times is a failed job retried?
+A failed job is retried 3 times before it is marked as broken.
+
+Source:   docs/Limits.md | Limits > Retries
+Release:  v2.1.0
+This section text holds for: v1.0.0 to v2.1.0 (current)
+------------------------------------------------------------------------------

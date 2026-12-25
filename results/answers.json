@@ -1,0 +1,99 @@
+{
+ "model": "llama3.2:latest",
+ "sections_per_prompt": 3,
+ "arms": {
+  "flat": {
+   "n": 37,
+   "right": 17,
+   "right_interval": {
+    "value": 0.4595,
+    "low": 0.3104,
+    "high": 0.6162
+   },
+   "wrong_time": 4,
+   "by_kind": {
+    "changed, now": [
+     7,
+     10
+    ],
+    "changed, past release": [
+     4,
+     11
+    ],
+    "changed, when": [
+     0,
+     10
+    ],
+    "never changed": [
+     6,
+     6
+    ]
+   },
+   "mean_prompt_tokens": 815.5
+  },
+  "filter": {
+   "n": 37,
+   "right": 20,
+   "right_interval": {
+    "value": 0.5405,
+    "low": 0.3838,
+    "high": 0.6896
+   },
+   "wrong_time": 0,
+   "by_kind": {
+    "changed, now": [
+     7,
+     10
+    ],
+    "changed, past release": [
+     7,
+     11
+    ],
+    "changed, when": [
+     0,
+     10
+    ],
+    "never changed": [
+     6,
+     6
+    ]
+   },
+   "mean_prompt_tokens": 938.8
+  },
+  "interval": {
+   "n": 37,
+   "right": 21,
+   "right_interval": {
+    "value": 0.5676,
+    "low": 0.4091,
+    "high": 0.7133
+   },
+   "wrong_time": 0,
+   "by_kind": {
+    "changed, now": [
+     7,
+     10
+    ],
+    "changed, past release": [
+     7,
+     11
+    ],
+    "changed, when": [
+     2,
+     10
+    ],
+    "never changed": [
+     5,
+     6
+    ]
+   },
+   "mean_prompt_tokens": 860.4
+  }
+ },
+ "load_average": [
+  2.28,
+  3.83,
+  4.75
+ ],
+ "machine_shared": true
+}

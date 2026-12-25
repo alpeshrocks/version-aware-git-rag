@@ -1,0 +1,267 @@
+{
+ "what": "Every test question read next to its old and new statement, after the freeze and before any arm was scored on the test set. Nothing was removed from the test set.",
+ "checked_by": "the coding assistant that built this repository, which also worded 138 of the questions, so this is not an independent check",
+ "checked": 219,
+ "wrong": 32,
+ "unclear": 9,
+ "by_writer": {
+  "qwen2.5-coder:latest": {
+   "checked": 81,
+   "wrong": 31,
+   "unclear": 9
+  },
+  "assistant": {
+   "checked": 138,
+   "wrong": 1,
+   "unclear": 0
+  }
+ },
+ "flagged": [
+  {
+   "qid": "c000-at_old",
+   "writer": "qwen2.5-coder:latest",
+   "verdict": "wrong",
+   "why": "a style edit was taken for a change, and the question is about something else"
+  },
+  {
+   "qid": "c000-when",
+   "writer": "qwen2.5-coder:latest",
+   "verdict": "wrong",
+   "why": "a style edit was taken for a change, and the question is about something else"
+  },
+  {
+   "qid": "c000-at_new",
+   "writer": "qwen2.5-coder:latest",
+   "verdict": "wrong",
+   "why": "a style edit was taken for a change, and the question is about something else"
+  },
+  {
+   "qid": "c015-at_old",
+   "writer": "qwen2.5-coder:latest",
+   "verdict": "wrong",
+   "why": "the old statement was about keeping a copy in a tap, not installing one"
+  },
+  {
+   "qid": "c015-when",
+   "writer": "qwen2.5-coder:latest",
+   "verdict": "unclear",
+   "why": "the topic is too vague to identify the statement"
+  },
+  {
+   "qid": "c016-at_old",
+   "writer": "qwen2.5-coder:latest",
+   "verdict": "wrong",
+   "why": "the same command with its options in another order"
+  },
+  {
+   "qid": "c016-when",
+   "writer": "qwen2.5-coder:latest",
+   "verdict": "wrong",
+   "why": "the same command with its options in another order"
+  },
+  {
+   "qid": "c017-when",
+   "writer": "qwen2.5-coder:latest",
+   "verdict": "unclear",
+   "why": "the topic is too vague to identify the statement"
+  },
+  {
+   "qid": "c024-now",
+   "writer": "qwen2.5-coder:latest",
+   "verdict": "unclear",
+   "why": "describes a fault as if it were the intended behaviour"
+  },
+  {
+   "qid": "c024-at_old",
+   "writer": "qwen2.5-coder:latest",
+   "verdict": "unclear",
+   "why": "describes a fault as if it were the intended behaviour"
+  },
+  {
+   "qid": "c024-when",
+   "writer": "qwen2.5-coder:latest",
+   "verdict": "unclear",
+   "why": "describes a fault as if it were the intended behaviour"
+  },
+  {
+   "qid": "c024-at_new",
+   "writer": "qwen2.5-coder:latest",
+   "verdict": "unclear",
+   "why": "describes a fault as if it were the intended behaviour"
+  },
+  {
+   "qid": "c025-when",
+   "writer": "qwen2.5-coder:latest",
+   "verdict": "unclear",
+   "why": "the topic is too vague to identify the statement"
+  },
+  {
+   "qid": "c026-when",
+   "writer": "qwen2.5-coder:latest",
+   "verdict": "unclear",
+   "why": "many sections made this change, so there is no single right section"
+  },
+  {
+   "qid": "c027-at_old",
+   "writer": "qwen2.5-coder:latest",
+   "verdict": "wrong",
+   "why": "asks about Python 2 but the label is the Python 3 command"
+  },
+  {
+   "qid": "c027-when",
+   "writer": "qwen2.5-coder:latest",
+   "verdict": "wrong",
+   "why": "pairs a Python 3 command with a Python 2 command"
+  },
+  {
+   "qid": "c028-at_old",
+   "writer": "qwen2.5-coder:latest",
+   "verdict": "wrong",
+   "why": "3.x and 3.y are two ways of writing the same thing"
+  },
+  {
+   "qid": "c028-when",
+   "writer": "qwen2.5-coder:latest",
+   "verdict": "wrong",
+   "why": "3.x and 3.y are two ways of writing the same thing"
+  },
+  {
+   "qid": "c029-at_old",
+   "writer": "qwen2.5-coder:latest",
+   "verdict": "wrong",
+   "why": "3.x and 3.y are two ways of writing the same thing"
+  },
+  {
+   "qid": "c029-when",
+   "writer": "qwen2.5-coder:latest",
+   "verdict": "wrong",
+   "why": "3.x and 3.y are two ways of writing the same thing"
+  },
+  {
+   "qid": "c030-at_old",
+   "writer": "qwen2.5-coder:latest",
+   "verdict": "wrong",
+   "why": "3.x and 3.y are two ways of writing the same thing"
+  },
+  {
+   "qid": "c030-when",
+   "writer": "qwen2.5-coder:latest",
+   "verdict": "wrong",
+   "why": "3.x and 3.y are two ways of writing the same thing"
+  },
+  {
+   "qid": "c030-at_new",
+   "writer": "qwen2.5-coder:latest",
+   "verdict": "wrong",
+   "why": "3.x and 3.y are two ways of writing the same thing"
+  },
+  {
+   "qid": "c031-at_old",
+   "writer": "qwen2.5-coder:latest",
+   "verdict": "wrong",
+   "why": "asks how to install pip but the label is the name of the pip command"
+  },
+  {
+   "qid": "c031-when",
+   "writer": "qwen2.5-coder:latest",
+   "verdict": "wrong",
+   "why": "asks how to install pip but the label is the name of the pip command"
+  },
+  {
+   "qid": "c033-at_old",
+   "writer": "qwen2.5-coder:latest",
+   "verdict": "wrong",
+   "why": "the question misreads the statement, and 3.6 to 3.y is a change of notation"
+  },
+  {
+   "qid": "c033-when",
+   "writer": "qwen2.5-coder:latest",
+   "verdict": "wrong",
+   "why": "the question misreads the statement, and 3.6 to 3.y is a change of notation"
+  },
+  {
+   "qid": "c033-at_new",
+   "writer": "qwen2.5-coder:latest",
+   "verdict": "wrong",
+   "why": "the question misreads the statement, and 3.6 to 3.y is a change of notation"
+  },
+  {
+   "qid": "c034-at_old",
+   "writer": "qwen2.5-coder:latest",
+   "verdict": "wrong",
+   "why": "asks about Python 2 but the old label is the Python 3 option"
+  },
+  {
+   "qid": "c034-when",
+   "writer": "qwen2.5-coder:latest",
+   "verdict": "wrong",
+   "why": "asks about Python 2 but the old label is the Python 3 option"
+  },
+  {
+   "qid": "c036-at_old",
+   "writer": "qwen2.5-coder:latest",
+   "verdict": "wrong",
+   "why": "example tap names were taken for an answer about web servers"
+  },
+  {
+   "qid": "c036-when",
+   "writer": "qwen2.5-coder:latest",
+   "verdict": "wrong",
+   "why": "example tap names were taken for an answer about web servers"
+  },
+  {
+   "qid": "c036-at_new",
+   "writer": "qwen2.5-coder:latest",
+   "verdict": "wrong",
+   "why": "example tap names were taken for an answer about web servers"
+  },
+  {
+   "qid": "c045-now",
+   "writer": "qwen2.5-coder:latest",
+   "verdict": "wrong",
+   "why": "part of a page title was taken for an audience"
+  },
+  {
+   "qid": "c045-at_old",
+   "writer": "qwen2.5-coder:latest",
+   "verdict": "wrong",
+   "why": "part of a page title was taken for an audience"
+  },
+  {
+   "qid": "c045-when",
+   "writer": "qwen2.5-coder:latest",
+   "verdict": "wrong",
+   "why": "part of a page title was taken for an audience"
+  },
+  {
+   "qid": "c045-at_new",
+   "writer": "qwen2.5-coder:latest",
+   "verdict": "wrong",
+   "why": "part of a page title was taken for an audience"
+  },
+  {
+   "qid": "c047-when",
+   "writer": "qwen2.5-coder:latest",
+   "verdict": "unclear",
+   "why": "the topic is too vague to identify the statement"
+  },
+  {
+   "qid": "c058-at_old",
+   "writer": "qwen2.5-coder:latest",
+   "verdict": "wrong",
+   "why": "the old statement says the declaration is not needed"
+  },
+  {
+   "qid": "c058-when",
+   "writer": "qwen2.5-coder:latest",
+   "verdict": "wrong",
+   "why": "the old statement says the declaration is not needed"
+  },
+  {
+   "qid": "c070-when",
+   "writer": "assistant",
+   "verdict": "wrong",
+   "why": "the number became a setting whose default may still be the same"
+  }
+ ]
+}

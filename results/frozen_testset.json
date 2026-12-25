@@ -1,0 +1,42 @@
+{
+ "facts_found": 169,
+ "facts_phrased": 169,
+ "kept_by_writer": {
+  "qwen2.5-coder:latest": 40,
+  "assistant": 67
+ },
+ "filter_outcomes": {
+  "kept": 107,
+  "the question gives the answer away": 8,
+  "model says the two wordings mean the same": 7,
+  "the question mentions time": 1,
+  "the question asks for an example, not a fact": 3,
+  "the question points at something it does not name": 2,
+  "the writer found no fact to ask about": 41
+ },
+ "questions": {
+  "dev": {
+   "changed at": 21,
+   "changed now": 5,
+   "changed when": 15,
+   "stable at": 8,
+   "stable now": 8
+  },
+  "test": {
+   "changed at": 88,
+   "changed now": 27,
+   "changed when": 64,
+   "stable at": 20,
+   "stable now": 20
+  }
+ },
+ "test_questions": 219,
+ "test_questions_by_writer": {
+  "qwen2.5-coder:latest": 81,
+  "assistant": 138
+ },
+ "test_facts": 84,
+ "test_sections": 68,
+ "sha256_all": "2b5843eff2a6d387a6ece538c4b72e4e89f046a8dd7f413838dd49e07792a611",
+ "sha256_test": "da617d731ad5c6c530dbf84b0fe8f8e6fa5eb18aa6c1a2ab240150340ac19a21"
+}
