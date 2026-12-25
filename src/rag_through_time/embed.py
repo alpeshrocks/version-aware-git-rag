@@ -1,7 +1,7 @@
 """Text embedders: the local ONNX model, a hashing stand-in, and an on-disk vector cache.
 
-Copied and trimmed from the author's agentic-rag-measured. The model is opened offline from a
-folder that already holds it, so nothing here can trigger a download.
+Copied and trimmed from the author's agentic-rag-ablation-benchmark. The model is opened offline
+from a folder that already holds it, so nothing here can trigger a download.
 """
 
 import hashlib

@@ -1,4 +1,4 @@
-# rag-through-time
+# version-aware-git-rag
 
 Ask a project's documentation a question and get the section that answers it, the releases it holds for, and a warning when another release says something different. It reads the history from git.
 
@@ -127,6 +127,6 @@ The embedding model is `Qdrant/bge-small-en-v1.5-onnx-Q` from Hugging Face (67 M
 - [VersionRAG](https://arxiv.org/abs/2510.08109) (Huwiler, Stockinger and Fürst, 2025) is the closest earlier work. It builds a graph of document versions and changes, uses hard version filters, and also tests a filter-only baseline. This project is much smaller and takes its labels from git diffs.
 - [TimelyRAG](https://aclanthology.org/2026.findings-emnlp.398/) (Nam et al., Findings of EMNLP 2026) covers regulations whose amendments keep most of the text.
 - The documentation belongs to the [Homebrew](https://github.com/Homebrew/brew) contributors, under the BSD 2-Clause licence. Only single sentences are quoted here, in [benchmark/](benchmark/NOTICE.md).
-- The BM25, tokenizer and embedding code is adapted from my own `agentic-rag-measured` (MIT). The embedding model is [bge-small-en-v1.5](https://huggingface.co/BAAI/bge-small-en-v1.5).
+- The BM25, tokenizer and embedding code is adapted from my own `agentic-rag-ablation-benchmark` (MIT). The embedding model is [bge-small-en-v1.5](https://huggingface.co/BAAI/bge-small-en-v1.5).
 
 MIT licence. The reasoning behind the design is in [DESIGN.md](DESIGN.md).
